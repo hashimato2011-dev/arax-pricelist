@@ -250,169 +250,6 @@ a.btn{text-decoration:none;color:inherit}
 .renrow label{display:grid;gap:3px;font-size:11.5px;color:var(--muted)}
 .renrow input{background:var(--panel);border:1.5px solid var(--line);border-radius:8px;padding:6px 9px;color:var(--ink);min-width:0}
 @media (max-width:700px){.renrow{grid-template-columns:1fr}}
-.lv{display:grid;grid-template-columns:270px minmax(0,1fr);gap:16px;align-items:start}
-.lvside{position:sticky;top:10px;display:flex;flex-direction:column;gap:10px;max-height:calc(100vh - 20px);overflow:auto;padding:2px 2px 8px}
-.sidenav{display:flex;flex-direction:column;gap:8px}
-.sidenav .nt{width:100%;min-height:50px;justify-content:flex-start;padding:8px 14px;font-size:14px}
-.lvside .navtools,.sideact{display:flex;flex-direction:column;align-items:stretch;gap:8px;margin:0}
-.lvside .navtools{padding-top:10px;border-top:1px solid var(--line)}
-.sideact{padding-top:10px;border-top:1px solid var(--line)}
-.sidecap{font-size:12.5px;color:var(--muted);text-align:center}
-.lvside .btn{justify-content:center;white-space:normal;text-align:center;line-height:1.5}
-.lvside .field{width:100%}
-.lvmain{min-width:0}
-@media (max-width:900px){.lv{grid-template-columns:minmax(0,1fr)}.lvside{position:static;max-height:none;overflow:visible}.sidenav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.sidenav .nt{flex-direction:column;justify-content:center;min-height:68px;padding:6px;font-size:12.5px}}
-.menuhome{max-width:900px;margin:10px auto;text-align:center}
-.menuhome h2{margin:0 0 4px;font-size:22px}
-.menugrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin-top:16px}
-.menugrid .nt{width:100%;min-height:86px;flex-direction:column;justify-content:center;gap:8px;font-size:16px}
-.menugrid .nt svg{width:30px;height:30px}
-.menugrid .catt{grid-column:1/-1;min-height:72px;flex-direction:row}
-.backbtn{width:100%;justify-content:center;margin-bottom:10px;border-color:var(--teal)}
-@media (max-width:600px){.menugrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.menugrid .nt{min-height:92px;font-size:14px}}
-@media (min-width:901px){.viewer .backbtn{display:none}}
-.smart{--sb:#0e0e11;--sc:#17171c;--sl:#2a2a32;--sr:#e63a2e;--st:#f2f2f4;--sm:#8b8b95;background:var(--sb);color:var(--st);border-radius:22px;padding:14px;border:1px solid #232329;font-family:inherit}
-.smtop{display:flex;align-items:center;gap:10px;padding:4px 2px 12px;border-bottom:1px solid var(--sl);margin-bottom:12px}
-.smlogo img{width:34px;height:34px;border-radius:8px;background:#fff;object-fit:contain;display:block}
-.smcrumb{flex:1;font-size:12.5px;color:var(--sm);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.smcrumb b{color:var(--st)}.smcrumb a{cursor:pointer;color:var(--sm);text-decoration:underline dotted}
-.smbtn{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border:1.5px solid var(--sl);background:var(--sc);color:var(--st);border-radius:10px;padding:8px 14px;font-weight:800;cursor:pointer;text-decoration:none;font-size:13.5px}
-.smbtn small{font-size:10.5px;color:var(--sm);font-weight:600}.smbtn.red{border-color:var(--sr);color:#fff;background:transparent;box-shadow:inset 0 0 0 1px rgba(230,58,46,.25)}.smbtn.red.big{background:var(--sr)}
-.smhero{padding:4px 4px 12px}.smhero h2{margin:0 0 4px;font-size:19px}.smhero p{margin:0;color:var(--sm);font-size:13px}
-.smcard{background:var(--sc);border:1px solid var(--sl);border-radius:16px;padding:14px;margin-bottom:12px}
-.smlab{font-size:12px;color:var(--sm);margin:6px 0 6px}
-.smchips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
-.smchip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--sl);background:#111115;color:var(--st);border-radius:9px;padding:6px 12px;font-size:13px;font-weight:700;cursor:pointer}
-.smchip.on{background:var(--sr);border-color:var(--sr);color:#fff;box-shadow:0 0 14px rgba(230,58,46,.35)}
-.cdot{width:12px;height:12px;border-radius:50%;display:inline-block;border:1px solid rgba(255,255,255,.35)}
-.smsearch{width:100%;margin-top:8px;background:#111115;border:1px solid var(--sl);border-radius:10px;padding:9px 12px;color:var(--st)}
-.smcount{display:flex;justify-content:space-between;align-items:center;padding:4px 6px 10px;color:var(--sm);font-size:13px}.smcount b{color:var(--st);font-size:17px}
-.smlist{display:flex;flex-direction:column;gap:8px}
-.smrow{display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center;text-align:right;background:var(--sc);border:1px solid var(--sl);border-radius:14px;padding:8px 10px;cursor:pointer;color:var(--st)}
-.smrow:hover{border-color:var(--sr)}
-.smthumb{width:56px;height:56px;border-radius:10px;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden}.smthumb img{max-width:100%;max-height:100%;object-fit:contain}.smthumb svg{width:26px;color:var(--sr)}
-.smrt{display:flex;flex-direction:column;gap:2px;min-width:0}.smrt b{font-size:14.5px}.smrt small{color:var(--sm);font-size:12px}
-.smpr{display:flex;flex-direction:column;align-items:flex-start;gap:0;white-space:nowrap}.smpr b{font-size:15px;color:#fff}.smpr small{font-size:10.5px;color:var(--sm)}
-.smempty{color:var(--sm);text-align:center;padding:30px}
-.smtag{font-size:11px;letter-spacing:2px;color:var(--sm);display:flex;align-items:center;gap:8px}
-.pulse{width:28px;height:2px;background:linear-gradient(90deg,transparent,var(--sr),transparent);animation:smp 1.6s infinite}@keyframes smp{50%{opacity:.3}}
-.smtitle{margin:6px 0 6px;font-size:24px;font-weight:900}.smdesc{margin:0 0 10px;color:#c9c9d1;font-size:13.5px;line-height:1.9}
-.smbadges{display:flex;flex-wrap:wrap;gap:6px}.smbadges span{border:1px solid var(--sl);border-radius:6px;padding:3px 9px;font-size:12px;color:#c9c9d1}.smbadges .red{border-color:var(--sr);color:#ff8a80}
-.smgrid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.smgrid2 .smcard{margin-bottom:12px}
-.smvis{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:radial-gradient(circle at 50% 40%,#1f1f26,#141418)}
-.smimg{max-width:100%;max-height:170px;object-fit:contain;background:#fff;border-radius:12px;padding:6px}
-.iso{width:100%;max-width:330px}
-.smprice{display:flex;flex-direction:column;gap:2px;padding:10px 12px;border:1px solid var(--sl);border-radius:12px;margin:8px 0 10px;background:#111115}.smprice b{font-size:26px;color:#fff}.smprice small{color:var(--sm);font-size:12px}
-.smspecs{display:grid;grid-template-columns:1fr 1fr;gap:8px}.smspec{border:1px solid var(--sl);border-radius:10px;padding:8px 10px;display:flex;flex-direction:column;gap:2px;background:#111115}.smspec small{font-size:11px;color:var(--sm)}.smspec b{font-size:14px}.smspec b.red{color:var(--sr)}
-.smcalc{display:grid;grid-template-columns:minmax(160px,1fr) 2fr;gap:12px;align-items:end}.smcalc label{display:grid;gap:5px;font-size:12px;color:var(--sm)}.smcalc input{background:#111115;border:1px solid var(--sl);border-radius:10px;padding:10px 12px;color:var(--st);font-size:16px;font-weight:800}
-.smres{display:flex;flex-wrap:wrap;gap:8px}.smres>div{border:1px solid var(--sl);border-radius:10px;padding:7px 12px;display:flex;flex-direction:column;background:#111115;min-width:110px}.smres small{font-size:11px;color:var(--sm)}.smres b{font-size:17px}.smres b.red{color:#ff6b5e}
-.smnote{margin:10px 0 0;font-size:11.5px;color:var(--sm)}
-.smnav{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}.smnav .smbtn{flex:1;min-width:150px}
-.smcts{display:flex;flex-direction:column;gap:8px;margin:8px 0 12px}
-.smct{display:grid;grid-template-columns:24px auto 1fr auto;gap:10px;align-items:center;border:1px solid var(--sl);border-radius:10px;padding:8px 10px;background:#111115}.smct a{color:#fff;font-weight:800;text-decoration:none;font-size:15px}.smct small{color:var(--sm)}.smct span{color:var(--sr)}
-.smct.addr{grid-template-columns:24px 1fr}.smct p{margin:0;font-size:13px;color:#d0d0d6}
-.smcopy{border:1px solid var(--sl);background:var(--sc);color:var(--st);border-radius:7px;padding:3px 10px;cursor:pointer;font-size:12px}
-.smnextc{display:flex;flex-direction:column;gap:3px}.smnextc small{color:var(--sm);font-size:11.5px}.smnextc span{color:#ff8a80;font-weight:800}
-.smartt{border-color:#e63a2e!important}
-@media (max-width:700px){.smgrid2,.smcalc{grid-template-columns:1fr}.smtitle{font-size:21px}.smart{padding:10px;border-radius:16px}.smrow{grid-template-columns:48px 1fr;}.smthumb{width:48px;height:48px}.smpr{grid-column:2;flex-direction:row;align-items:baseline;gap:6px}}
-.smbig{width:100%;max-height:340px;object-fit:contain;background:#fff;border-radius:12px;cursor:zoom-in}
-.smthumbs{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
-.smth{width:58px;height:58px;padding:2px;border-radius:9px;border:1.5px solid var(--sl);background:#fff;cursor:pointer}.smth.on{border-color:var(--sr);box-shadow:0 0 10px rgba(230,58,46,.45)}.smth img{width:100%;height:100%;object-fit:contain}
-.smup{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:center;width:100%;padding-top:8px;border-top:1px dashed var(--sl);margin-top:4px}.smup small{width:100%;text-align:center;color:var(--sm);font-size:11.5px}
-.smzoom{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:80;display:flex;align-items:center;justify-content:center;padding:14px;cursor:zoom-out}.smzoom img{max-width:100%;max-height:100%;object-fit:contain;background:#fff;border-radius:8px}.smzoom span{position:absolute;top:14px;left:18px;color:#fff;font-size:26px}
-.sm3d{position:relative;width:100%;height:290px;display:flex;align-items:center;justify-content:center;perspective:900px;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
-.sm3d:active{cursor:grabbing}
-.smtilt{width:78%;max-width:300px;transform-style:preserve-3d;will-change:transform}
-.smtilt img{width:100%;max-height:250px;object-fit:contain;background:#fff;border-radius:14px;box-shadow:0 22px 40px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08);display:block;pointer-events:none}
-.smshadow{position:absolute;bottom:6px;left:22%;right:22%;height:16px;border-radius:50%;background:radial-gradient(ellipse at center,rgba(230,58,46,.35),transparent 70%);filter:blur(4px);pointer-events:none}
-.smhint{position:absolute;top:4px;left:8px;font-size:10.5px;color:var(--sm);pointer-events:none}
-.smframes{position:relative;width:80%;max-width:320px;height:250px}
-.smframes img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;border-radius:14px;opacity:0;transition:opacity .18s linear;pointer-events:none}
-.smframes img.on{opacity:1}
-.smbox{position:relative;width:1px;height:1px;transform-style:preserve-3d;will-change:transform}
-.smbox .fc{position:absolute;left:0;top:0;background-size:cover;background-position:center;background-color:#ddd;border:1px solid rgba(230,58,46,.55);backface-visibility:hidden}
-.smmodes{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;width:100%}
-.smmodes .smchip[disabled]{opacity:.35;cursor:not-allowed}
-@media (prefers-reduced-motion:reduce){.smframes img{transition:none}}
-.smspin{position:relative;height:240px;transform-style:preserve-3d;will-change:transform}
-.smspin img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;backface-visibility:hidden;pointer-events:none}
-.smspin img:not(:first-child):not(:last-child){backface-visibility:visible}
-img.cut{background:transparent!important;box-shadow:none!important;border-radius:0!important;filter:drop-shadow(0 16px 18px rgba(0,0,0,.55))}
-.smspin img.cut{filter:none}
-.smframes img.cut,.smtilt img.cut{padding:0}
-.smbig.cut{background:transparent}
-.smth img.cut{background:transparent}
-.cutgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0}
-.cutgrid small{display:block;color:var(--muted);margin-bottom:4px;font-size:12px}
-.cutgrid img{width:100%;max-height:260px;object-fit:contain;border-radius:10px;background:#fff;display:block}
-.checker{border-radius:10px;background:conic-gradient(#2a3150 25%,#3a4366 0 50%,#2a3150 0 75%,#3a4366 0) 0 0/18px 18px;min-height:120px;display:flex;align-items:center;justify-content:center}
-.checker img{background:transparent}
-.cutsl{display:grid;gap:4px;font-size:13px;margin-top:6px}
-.cutsl input{width:100%}
-.scx{--g:#c9a36a;--g2:#e8d3a5;--tx:#efe7da;--mu:#9a8f80;background:#070707;color:var(--tx);border-radius:22px;overflow:hidden;position:relative;font-family:inherit}
-.scload{padding:80px 20px;text-align:center;color:#9a8f80}
-.scnav{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:14px;padding:12px 18px;background:linear-gradient(180deg,rgba(7,7,7,.95),rgba(7,7,7,.6));backdrop-filter:blur(6px);border-bottom:1px solid rgba(201,163,106,.18)}
-.scbrand{display:flex;align-items:center;gap:8px}.scbrand img{width:30px;height:30px;border-radius:7px;background:#fff;object-fit:contain}.scbrand span{font-family:Georgia,'Times New Roman',serif;letter-spacing:5px;color:var(--g2);font-size:17px}
-.scbrand.big img{width:48px;height:48px}.scbrand.big span{font-family:inherit;letter-spacing:0;font-size:20px;font-weight:900}
-.sclinks{flex:1;display:flex;gap:16px;justify-content:center}.sclinks a{color:var(--mu);font-size:13px;cursor:pointer}.sclinks a:hover{color:var(--g2)}
-.scgold{border:1px solid var(--g);background:linear-gradient(180deg,#d8b67c,#b38a4f);color:#1a1208;border-radius:8px;padding:8px 16px;font-weight:900;cursor:pointer;box-shadow:0 6px 20px rgba(201,163,106,.25)}
-.scarrow{position:sticky;float:right;top:48%;z-index:4;width:34px;height:34px;margin:-17px 8px;border-radius:50%;border:1px solid rgba(201,163,106,.35);background:rgba(10,10,10,.6);color:var(--g2);font-size:20px;cursor:pointer}
-.scarrow.l{float:left}
-.sc{position:relative;min-height:82vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:60px 22px;overflow:hidden;background:radial-gradient(ellipse 60% 55% at 50% 22%,rgba(201,163,106,.13),transparent 70%),#070707}
-.sckick{display:block;font-size:11px;letter-spacing:4px;color:var(--g);margin-bottom:6px}
-.sc h1{font-size:clamp(28px,4.2vw,46px);line-height:1.35;margin:0 0 10px;font-weight:900;background:linear-gradient(180deg,#f5e7c8,#c9a36a);-webkit-background-clip:text;background-clip:text;color:transparent}
-.sc h2{font-size:clamp(24px,3.6vw,40px);margin:0 0 8px;font-weight:900;color:var(--g2);text-align:center}
-.sc p{color:var(--mu);max-width:560px;margin:0 auto 14px;line-height:1.9;text-align:center}
-.sc-hero{flex-direction:row;gap:30px;flex-wrap:wrap}.sc-hero .sccopy{flex:1;min-width:240px;max-width:420px;text-align:right}.sc-hero .sccopy p{text-align:right;margin-right:0}
-.scglow{position:absolute;inset:auto 10% -20% 10%;height:60%;background:radial-gradient(ellipse at center,rgba(201,163,106,.18),transparent 65%);pointer-events:none}
-.scstage{position:relative;z-index:1;will-change:transform;display:flex;align-items:center;justify-content:center}
-.scp{width:min(460px,78vw);max-height:46vh;object-fit:contain;filter:drop-shadow(0 30px 30px rgba(0,0,0,.75)) drop-shadow(0 0 30px rgba(201,163,106,.12))}
-.scp.big{width:min(560px,86vw);max-height:52vh}
-.scisob{display:flex;align-items:center;justify-content:center;width:100%}.scisob .iso{width:100%;max-width:220px;height:auto}.scisob .iso text:last-child{display:none}
-.scfam .scisob .iso{max-width:150px;height:110px}
-.scph{width:200px;height:200px;display:flex;align-items:center;justify-content:center;color:var(--g)}.scph svg{width:60px}
-.scfloor{position:absolute;bottom:12%;left:20%;right:20%;height:30px;border-radius:50%;background:radial-gradient(ellipse at center,rgba(0,0,0,.8),transparent 70%);filter:blur(6px)}
-.sctitle{position:relative;z-index:2;text-align:center;margin-bottom:22px}.sctitle.left{text-align:right}
-.scmeta{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:22px;position:relative;z-index:2}.scmeta span{border:1px solid rgba(201,163,106,.3);border-radius:20px;padding:5px 14px;font-size:13px;color:var(--tx)}.scmeta .g{color:#1a1208;background:var(--g);border-color:var(--g);font-weight:800}
-.sc-macro{min-height:70vh;padding:0}.scmacro{position:absolute;inset:0;will-change:transform;display:flex;align-items:center;justify-content:center}.scmacro img{width:70%;max-height:90%;object-fit:contain;filter:contrast(1.08) saturate(1.05)}
-.sc-macro::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 35%,rgba(7,7,7,.85) 75%)}
-.scmacrotxt{position:relative;z-index:2;align-self:flex-start;margin:auto 6% 8% auto;max-width:360px;text-align:right}.scmacrotxt p{text-align:right;margin-right:0}
-.scexp{--s:0;position:relative;width:min(420px,80vw);height:300px;perspective:900px}
-.scl{position:absolute;left:0;right:0;height:56px;top:50%;transform-style:preserve-3d}
-.scl i{position:absolute;inset:0;transform:rotateX(62deg) rotateZ(-30deg);border-radius:6px;box-shadow:0 18px 30px rgba(0,0,0,.6)}
-.scl.l1{transform:translateY(calc(-28px - var(--s)*95px))}.scl.l1 i{background:linear-gradient(135deg,#b4442f,#7d2a1d);border:1px solid #e07a5f}
-.scl.l2{transform:translateY(-28px)}.scl.l2 i{background:linear-gradient(135deg,#6d6a66,#4a4844);height:30%;top:35%}
-.scl.l3{transform:translateY(calc(-28px + var(--s)*95px))}.scl.l3 i{background:linear-gradient(135deg,#8d8a85,#5b5955);border:1px solid #a9a6a0}
-.scl span{position:absolute;right:-6px;top:50%;transform:translate(100%,-50%);white-space:nowrap;font-size:13px;color:var(--g2);opacity:var(--s);padding-right:14px;border-right:1px solid var(--g)}
-.scfams{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px;width:100%;max-width:980px;position:relative;z-index:2}
-.scfam{display:flex;flex-direction:column;align-items:center;gap:6px;padding:16px 10px 14px;border-radius:16px;border:1px solid rgba(201,163,106,.18);background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.01));color:var(--tx);cursor:pointer;transition:transform .25s,border-color .25s}
-.scfam:hover{transform:translateY(-6px);border-color:var(--g)}
-.scfam img{height:110px;max-width:100%;object-fit:contain;filter:drop-shadow(0 14px 14px rgba(0,0,0,.7))}.scfam b{font-size:15px}.scfam small{color:var(--mu);font-size:11.5px}
-.scghost{font-family:Georgia,serif;letter-spacing:6px;color:rgba(201,163,106,.22)!important;font-size:clamp(14px,2.4vw,22px)}
-.scstats{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;margin:10px 0 18px}.scstats>div{min-width:150px;border:1px solid rgba(201,163,106,.22);border-radius:14px;padding:16px;text-align:center;background:rgba(255,255,255,.02)}.scstats b{display:block;font-size:40px;color:var(--g2);font-weight:900}.scstats small{color:var(--mu)}
-.scquote{font-size:15px}
-.sc-step{flex-direction:row;gap:20px;flex-wrap:wrap}.sc-step h2{text-align:right;font-family:inherit;line-height:1.5}
-.scplat{position:relative;width:min(460px,86vw);height:380px;display:flex;align-items:center;justify-content:center;perspective:900px}
-.scring{position:absolute;bottom:40px;left:8%;right:8%;height:70px;border-radius:50%;border:2px solid rgba(201,163,106,.55);box-shadow:0 0 30px rgba(201,163,106,.35),inset 0 0 26px rgba(201,163,106,.25);transform:rotateX(70deg)}
-.scring.r2{left:20%;right:20%;bottom:55px;height:40px;border-color:rgba(232,211,165,.35);animation:scr 3s ease-in-out infinite}
-@keyframes scr{50%{opacity:.35;transform:rotateX(70deg) scale(1.08)}}
-.scplat .scp{width:min(320px,70vw);max-height:260px}
-.sc-contact{min-height:60vh}.scparticles{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
-.sccontact{position:relative;z-index:2;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px;max-width:820px}
-.sccols{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:center}.sccols p{margin:0;color:var(--tx);font-size:13.5px;max-width:none}.sccols a{display:flex;flex-direction:column;color:var(--g2);text-decoration:none;font-weight:800}.sccols a small{color:var(--mu);font-weight:500;font-size:11px}
-.scweb{color:var(--g);font-family:Georgia,serif;letter-spacing:3px;text-decoration:none}
-.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease var(--d,0ms),transform .8s ease var(--d,0ms)}.rv.in{opacity:1;transform:none}
-@media (max-width:700px){.sclinks{display:none}.scarrow{display:none}.sc{min-height:76vh;padding:46px 14px}.sc-hero .sccopy,.sctitle.left{text-align:center}.sc-hero .sccopy p{text-align:center;margin:0 auto 14px}.scl span{right:auto;left:50%;top:auto;bottom:-24px;transform:translateX(-50%);border:0;padding:0;font-size:12px}.scfams{grid-template-columns:repeat(2,minmax(0,1fr))}.scfam img{height:84px}}
-@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.scring.r2{animation:none}}
-.smgal{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
-.smtile{display:flex;flex-direction:column;align-items:center;gap:8px;padding:12px 10px 14px;border-radius:16px;border:1px solid var(--sl);background:var(--sc);color:var(--st);cursor:pointer;transition:transform .2s,border-color .2s}
-.smtile:hover{transform:translateY(-4px);border-color:var(--sr)}
-.smtimg{width:100%;height:140px;display:flex;align-items:center;justify-content:center;border-radius:12px;background:radial-gradient(circle at 50% 45%,#22222a,#141418)}
-.smtimg img{max-width:92%;max-height:130px;object-fit:contain;border-radius:8px;background:#fff}.smtimg img.cut{background:transparent}
-.smtimg .iso{width:100%;max-height:130px}
-.smtile b{font-size:14.5px;text-align:center}
-.smone{display:flex;flex-direction:column;align-items:center}.smone .smtitle{text-align:center}
-.smone .smvis{width:100%;max-width:640px;display:flex;flex-direction:column;align-items:center;gap:8px}
-@media (max-width:600px){.smgal{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.smtimg{height:110px}.smtimg img{max-height:100px}}
 .card{min-width:0}
 .form{grid-template-columns:minmax(0,1fr)}
 .form>label{min-width:0}
@@ -451,86 +288,6 @@ img.cut{background:transparent!important;box-shadow:none!important;border-radius
   #print-root .page:last-child{page-break-after:auto;break-after:auto}
   #print-root.plain{padding:10mm;color:#111;font-size:10pt}
 }
-
-/* ================= ARAX SIGNATURE THEME — navy ink · terracotta · sand ================= */
-:root{--bg:#090e1d;--bg2:#10172e;--panel:#121a35;--panel2:#18234a;--line:#26345f;--ink:#eef2ff;--muted:#9ba8cc;--red:#e2563c;--amber:#f2b65e;--teal:#33d6b8;--blue:#6a93ff;--violet:#a98bff;--sand:#ead2a6;--navy:#1b2a6b}
-body{background-color:var(--bg);background-image:
-  radial-gradient(900px 600px at 105% -10%,rgba(226,86,60,.20),transparent 60%),
-  radial-gradient(800px 600px at -10% 110%,rgba(106,147,255,.18),transparent 60%),
-  radial-gradient(700px 500px at 50% 50%,rgba(234,210,166,.05),transparent 70%),
-  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='70' viewBox='0 0 120 70'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.035'%3E%3Cpath d='M0 35l30-17.5 30 17.5-30 17.5zM60 35l30-17.5 30 17.5-30 17.5zM30 0l30 17.5L90 0M30 70l30-17.5L90 70'/%3E%3C/g%3E%3C/svg%3E");
-  background-attachment:fixed;animation:araxbg 40s ease-in-out infinite alternate}
-@keyframes araxbg{to{background-position:30% 10%,70% 90%,50% 50%,120px 70px}}
-aside{background:linear-gradient(180deg,rgba(14,20,42,.92),rgba(9,14,29,.92));backdrop-filter:blur(10px)}
-.brand .logo-box{box-shadow:0 0 0 1px rgba(234,210,166,.35),0 10px 30px rgba(226,86,60,.25)}
-.tile{border-radius:14px;transition:transform .2s,background .2s,box-shadow .2s}
-.tile:hover{transform:translateX(-3px)}
-.topbar h1{background:linear-gradient(90deg,#fff,var(--sand));-webkit-background-clip:text;background-clip:text;color:transparent}
-.btn{border-radius:11px;transition:transform .15s,box-shadow .2s,border-color .2s}
-.btn:hover{transform:translateY(-1px)}
-.btn.primary{background:linear-gradient(135deg,#e85d40,#c63d27);border-color:#e85d40;box-shadow:0 8px 22px rgba(226,86,60,.35)}
-.card{background:linear-gradient(180deg,rgba(24,35,74,.85),rgba(16,23,46,.9));border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-/* list navigation tiles: glass cards with 3D tilt */
-.sidenav .nt,.menugrid .nt{position:relative;overflow:hidden;border-radius:14px;border:1px solid rgba(255,255,255,.08);background:linear-gradient(135deg,color-mix(in srgb,var(--c) 16%,#121a35),#0f1630);
-  transform:perspective(700px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateZ(0);transition:transform .18s,box-shadow .25s,border-color .25s}
-.sidenav .nt::before,.menugrid .nt::before{content:"";position:absolute;inset:0;background:radial-gradient(180px 80px at var(--mx,50%) var(--my,0%),rgba(255,255,255,.14),transparent 70%);opacity:0;transition:opacity .25s;pointer-events:none}
-.sidenav .nt:hover::before,.menugrid .nt:hover::before{opacity:1}
-.sidenav .nt::after,.menugrid .nt::after{content:"";position:absolute;inset-inline-start:0;top:12%;bottom:12%;width:3px;border-radius:3px;background:var(--c);box-shadow:0 0 12px var(--c)}
-.sidenav .nt:hover,.menugrid .nt:hover{border-color:color-mix(in srgb,var(--c) 70%,transparent);box-shadow:0 12px 28px rgba(0,0,0,.35),0 0 22px color-mix(in srgb,var(--c) 30%,transparent)}
-.sidenav .nt.on{background:linear-gradient(135deg,color-mix(in srgb,var(--c) 55%,#1b2a6b),color-mix(in srgb,var(--c) 22%,#121a35));border-color:var(--c);box-shadow:0 0 0 1px var(--c),0 14px 34px color-mix(in srgb,var(--c) 35%,transparent)}
-.sidenav .nt svg,.menugrid .nt svg{filter:drop-shadow(0 0 6px color-mix(in srgb,var(--c) 70%,transparent))}
-.menuhome h2{font-size:28px;background:linear-gradient(90deg,var(--sand),#fff,var(--sand));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
-@keyframes shine{to{background-position:200% center}}
-.menugrid .nt{animation:popIn .55s cubic-bezier(.2,.9,.3,1.2) both}
-.menugrid .nt:nth-child(2){animation-delay:.05s}.menugrid .nt:nth-child(3){animation-delay:.1s}.menugrid .nt:nth-child(4){animation-delay:.15s}.menugrid .nt:nth-child(5){animation-delay:.2s}.menugrid .nt:nth-child(6){animation-delay:.25s}.menugrid .nt:nth-child(7){animation-delay:.3s}.menugrid .nt:nth-child(8){animation-delay:.35s}.menugrid .nt:nth-child(9){animation-delay:.4s}.menugrid .nt:nth-child(10){animation-delay:.45s}
-@keyframes popIn{from{opacity:0;transform:translateY(18px) scale(.94)}}
-/* stage around the A4 page */
-.stage{background:radial-gradient(ellipse at 50% 0%,rgba(234,210,166,.10),transparent 60%),linear-gradient(180deg,#1a2244,#121935);border:1px solid rgba(234,210,166,.14);border-radius:20px;box-shadow:inset 0 0 60px rgba(0,0,0,.35)}
-.stage .page{animation:pageIn .5s cubic-bezier(.2,.8,.2,1) both;box-shadow:0 30px 60px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.06)}
-@keyframes pageIn{from{opacity:0;transform:translateY(16px) scale(.985)}}
-.lvmain{animation:fadeIn .35s ease both}@keyframes fadeIn{from{opacity:0}}
-/* printed page — brand look (also used for print/PDF) */
-.pl-title{color:#1b2a6b;letter-spacing:-.2px}
-.pl-sub{color:#4a5578}
-.pl-rule{height:1.4mm;background:linear-gradient(90deg,#1b2a6b 0 34%,#e2563c 34% 66%,#d8b67c 66%);border-radius:2mm}
-table.pl caption{background:linear-gradient(90deg,#1b2a6b,#2c3f8f);border:0;border-right:2.2mm solid #e2563c;letter-spacing:.2px}
-table.pl th{background:#f6efe3;color:#1b2a6b;border-color:#1b2a6b}
-table.pl td{border-color:#2b3561}
-table.pl td.price{color:#1b2a6b}
-table.pl tbody tr:nth-child(even) td{background:#f8f9fd}
-table.pl .multi div{border-bottom-color:#d6dbea}
-.pl-notes li::before{background:#e2563c;box-shadow:0 0 0 .6mm rgba(226,86,60,.18)}
-.pl-foot{border-top:1.5px solid #1b2a6b}.pl-foot b{color:#1b2a6b}
-/* smart catalog palette harmonised with the brand */
-.smart{--sb:#0b1124;--sc:#121a36;--sl:#26335e;--sr:#e2563c;--st:#f1f4ff;--sm:#93a0c6;background:radial-gradient(900px 400px at 100% 0%,rgba(226,86,60,.12),transparent 60%),radial-gradient(700px 400px at 0% 100%,rgba(106,147,255,.12),transparent 60%),#0b1124;border:1px solid rgba(234,210,166,.14);box-shadow:0 20px 50px rgba(0,0,0,.35)}
-.smtile{transform:perspective(700px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));animation:popIn .5s both}
-.smtile:hover{box-shadow:0 14px 30px rgba(0,0,0,.4),0 0 20px rgba(226,86,60,.25)}
-.smtimg{background:radial-gradient(circle at 50% 40%,#25305a,#121a36)}
-.smchip.on{background:linear-gradient(135deg,#e85d40,#c63d27)}
-.scx{--g:#ead2a6;--g2:#f5e6c8}
-.scgold{background:linear-gradient(180deg,#f0d9ad,#cfa86a)}
-/* product page: tabs, specs, CAD */
-.smhead{display:flex;flex-direction:column;align-items:center;gap:4px}
-.smkind{font-size:11.5px;letter-spacing:1px;color:var(--sand);border:1px solid rgba(234,210,166,.35);border-radius:20px;padding:2px 12px}
-.smtabs{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:12px 0 14px;padding:5px;background:#0b1124;border:1px solid var(--sl);border-radius:14px;width:fit-content;margin-inline:auto}
-.smtab{border:0;background:transparent;color:var(--sm);font-weight:800;padding:8px 14px;border-radius:10px;cursor:pointer;transition:background .2s,color .2s}
-.smtab.on{background:linear-gradient(135deg,#e85d40,#c63d27);color:#fff;box-shadow:0 6px 16px rgba(226,86,60,.35)}
-.smbody{width:100%;animation:fadeIn .35s ease both}
-.spgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;width:100%}
-.sprow{display:flex;flex-direction:column;gap:3px;padding:12px 14px;border-radius:12px;background:linear-gradient(135deg,#16204a,#101834);border:1px solid var(--sl);animation:popIn .45s both;animation-delay:var(--d)}
-.sprow small{color:var(--sm);font-size:11.5px}.sprow b{font-size:15.5px;color:#fff}
-.cadwrap{width:100%;border-radius:14px;overflow:hidden;border:1px solid #2b5d93;box-shadow:0 0 0 4px rgba(127,182,234,.08)}
-.cadsvg{display:block;width:100%;height:auto}
-.cadsvg .cadln{stroke-dasharray:inherit}
-.caddl{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px}
-.cadgal{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}
-.cadit{position:relative;background:#fff;border-radius:10px;padding:6px}.cadit img{width:100%;height:150px;object-fit:contain;cursor:zoom-in;display:block}.cadit button{position:absolute;top:6px;left:6px}
-.schwrap{display:grid;grid-template-columns:1.4fr 1fr;gap:14px;align-items:center;width:100%}
-.sch3d{display:flex;justify-content:center;animation:floaty 5s ease-in-out infinite}.sch3d .iso{max-width:420px}
-@keyframes floaty{50%{transform:translateY(-8px)}}
-.schlegend{display:flex;flex-direction:column;gap:8px}.schlegend div{border-inline-start:3px solid var(--sr);padding:6px 12px;background:#101834;border-radius:8px}.schlegend small{display:block;color:var(--sm);font-size:11.5px}.schlegend b{color:#fff}
-@media (max-width:700px){.schwrap{grid-template-columns:1fr}.smtabs{width:100%}.smtab{flex:1;padding:8px 6px;font-size:12.5px}}
-@media (prefers-reduced-motion:reduce){body{animation:none}.menugrid .nt,.smtile,.sprow,.stage .page{animation:none}.sch3d{animation:none}}
 </style>
 </head>
 <body>
@@ -803,7 +560,6 @@ function viewerData(catB64,catFile){
   const used=new Set(),imgs=new Set();
   d.sheets.forEach(sh=>{if(sh.badge)imgs.add(sh.badge);sh.tables.forEach(tb=>{gridOf(tb).forEach(o=>cellProducts(o.cell).forEach(id=>used.add(id)));Object.values(tb.imgs||{}).forEach(ks=>ks.forEach(k=>imgs.add(k)))})});
   d.products=d.products.filter(p=>used.has(p.id));
-  if(!S.smartHidden&&S.smartImgs){const vids=new Set(d.sheets.map(s=>s.id));d.smartImgs={};for(const id in S.smartImgs){if(vids.has(id.split(':')[0])){d.smartImgs[id]=S.smartImgs[id];S.smartImgs[id].forEach(k=>imgs.add(k))}}d.smartView=S.smartView||{};d.smartCut=S.smartCut||{};d.smartCad={};for(const id in (S.smartCad||{})){if(vids.has(id.split(':')[0])){d.smartCad[id]=S.smartCad[id];S.smartCad[id].forEach(k=>imgs.add(k))}}}else{delete d.smartImgs;delete d.smartView;delete d.smartCut}
   const im={};imgs.forEach(k=>{if(d.images&&d.images[k])im[k]=d.images[k]});d.images=im;
   if(d.settings.logo===DEFAULT_LOGO)delete d.settings.logo;
   if(d.settings.icon===DEFAULT_ICON)delete d.settings.icon;
@@ -1061,7 +817,7 @@ function newCycle(){
 }
 
 /* ---------- PRINTABLE LISTS ---------- */
-let curSheet=VIEWER?null:(S.sheets.find(s=>!s.hidden)?.id||S.sheets[0].id), editing=false;
+let curSheet=S.sheets.find(s=>!s.hidden)?.id||S.sheets[0].id, editing=false;
 function priceCellHtml(id,edit){
   const v=priceOf(id);
   const shown=v?fmt(v):'<span class="na">تماس بگیرید</span>';
@@ -1327,460 +1083,17 @@ async function renderCatalogPanel(){
     const box=p.querySelector('.catbox');box.addEventListener('dragover',e=>{e.preventDefault()});box.addEventListener('drop',e=>{e.preventDefault();const f=e.dataTransfer.files&&e.dataTransfer.files[0];if(f)storeCatalog(f)})}
   showCatalogPages();
 }
-/* ---------- SMART CATALOG (کاتالوگ هوشمند) ---------- */
-const SPARK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>';
-const SM={view:'show',fam:'all',color:'all',dims:'all',q:'',id:null,pick:0,qty:''};
-const COLOR_HEX={'طوسی':'#9aa0a6','سیمانی':'#9aa0a6','قرمز':'#c0392b','مشکی':'#222','سیاه':'#222','سفید':'#f4f4f4','زرد':'#e7b416','آبی':'#2f6fd6','نارنجی':'#e67e22','سبز':'#27ae60','نخودی':'#d9c49a','کرمی':'#eadbb8'};
-function colorDot(lab){const k=Object.keys(COLOR_HEX).filter(c=>String(lab).includes(c));if(!k.length)return '';return `<i class="cdot" style="background:${k.length>1?`linear-gradient(90deg,${k.map(c=>COLOR_HEX[c]).join(',')})`:COLOR_HEX[k[0]]}"></i>`}
-function cellText(c){return typeof c==='string'?c:(c&&c.t)||''}
-function smartModels(){
-  const out=[];
-  S.sheets.filter(s=>!s.hidden).forEach(sh=>sh.tables.forEach((t,ti)=>{
-    const nc=t.cols.length,g=gridOf(t),at=(r,c)=>g.find(o=>o.r<=r&&r<o.r+o.rs&&o.c<=c&&c<o.c+o.cs);
-    const find=re=>t.cols.findIndex(h=>re.test(h));
-    const nameC=find(/نام|نوع کالا/),dimC=find(/ابعاد|سایز/),wC=find(/وزن/),capC=find(/ظرفیت/);
-    const band=String(t.band||'');const unit=/متر مربع/.test(band)?'متر مربع':/قالب/.test(band)?'قالب':/تن[,،)\s]|تن$|\(تن/.test(band+' '+t.cols.join(' '))?'تن':/قطعه|عدد/.test(band+' '+t.cols.join(' '))?'عدد':(/بلوک|آجر/.test(sh.name)?'عدد':'واحد');
-    const pc=priceCols(t);const names={};
-    for(let r=0;r<t.rows.length;r++){
-      const prices=[];const seen=new Set();
-      for(let c=0;c<nc;c++){if(!pc[c]&&!(at(r,c)&&at(r,c).cs>1))continue;const o=at(r,c);if(!o||seen.has(o))continue;seen.add(o);
-        const cell=o.cell;if(!cell||typeof cell!=='object')continue;
-        const hdr=t.cols.slice(o.c,o.c+o.cs).join(' / ').replace(/\(.*?\)/g,'').trim();
-        if(cell.p)prices.push({label:/قیمت/.test(hdr)?'':hdr,id:cell.p});
-        if(cell.m)cell.m.forEach(([lab,id])=>{if(id)prices.push({label:lab,id})});
-      }
-      const ok=prices.filter(p=>priceOf(p.id));if(!ok.length)continue;
-      const name=nameC>=0&&at(r,nameC)?cellText(at(r,nameC).cell).replace(/\n/g,' ').trim():'';
-      const dims=dimC>=0&&at(r,dimC)&&at(r,dimC).c===dimC?cellText(at(r,dimC).cell).replace(/\n/g,' ').trim():'';
-      const weight=wC>=0&&at(r,wC)?cellText(at(r,wC).cell).replace(/\n/g,' ').trim():'';
-      const cap=capC>=0&&at(r,capC)?cellText(at(r,capC).cell).trim():'';
-      const img=((t.imgs||{})[r]||[]).find(k=>k!=='new'&&S.images[k]);
-      names[name]=(names[name]||0)+1;
-      out.push({id:sh.id+':'+ti+':'+r,fam:sh.id,famName:sh.name,band,name,dims,weight,cap,unit,prices:ok,img});
-    }
-  }));
-  // a title for every model: name alone when unique, name + size when the family repeats names
-  const cnt={};out.forEach(m=>{const k=m.fam+'|'+m.name;cnt[k]=(cnt[k]||0)+1});
-  out.forEach(m=>{const dup=cnt[m.fam+'|'+m.name]>1;const nm=m.name&&m.name!=='-'?m.name:m.famName;m.title=dup&&m.dims?`${nm} ${m.dims.replace(/\s*(دوجداره|سه‌جداره|چهارجداره|چهار جداره).*/,'')}`.trim():nm;
-    const pr=m.prices.map(p=>priceOf(p.id)).filter(Boolean);m.min=Math.min(...pr);m.max=Math.max(...pr);});
-  return out;
-}
-function nums(s){return (toLatin(s).match(/\d+(?:[.\/]\d+)?/g)||[]).map(x=>parseFloat(x.replace('/','.')))}
-function perPallet(cap){const m=toLatin(cap).match(/(\d+)\s*×\s*(\d+)\s*پالت/);if(m)return +m[1];const n=nums(cap);return n.length===1?n[0]:0}
-function smartCalc(m){
-  const isBlock=/بلوک|آجر/.test(m.famName+' '+m.name);const dn=nums(m.dims);
-  if(m.unit==='متر مربع')return {kind:'area',label:'متراژ مورد نیاز (متر مربع)',per:1,pal:parseFloat(toLatin(m.cap))||0,palUnit:'متر مربع'};
-  if(isBlock&&dn.length>=2){const L=dn[0],H=dn[1];return {kind:'wall',label:'متراژ دیوار (متر مربع)',per:10000/(L*H),pal:perPallet(m.cap),palUnit:'عدد'}}
-  return {kind:'qty',label:`تعداد (${m.unit})`,per:1,pal:perPallet(m.cap),palUnit:m.unit};
-}
-function isoBox(dims,flat,bare){
-  let n=nums(dims);if(n.length<3)return '';if(flat){const s=[...n].sort((x,y)=>y-x);n=[s[0],s[2],s[1]]}const [a,b,c]=n;const mx=Math.max(a,b,c);const k=120/mx;
-  const L=a*k,H=b*k,W=c*k;const cx=Math.cos(Math.PI/6),sy=.5;
-  const P=(x,y,z)=>[170+(x-z)*cx,150-y+(x+z)*sy*.6];
-  const pts=[[0,0,0],[L,0,0],[L,H,0],[0,H,0],[0,0,W],[L,0,W],[L,H,W],[0,H,W]].map(p=>P(...p));
-  const poly=(ids,fill)=>`<polygon points="${ids.map(i=>pts[i].join(',')).join(' ')}" fill="${fill}" stroke="#e63a2e" stroke-width="1.4"/>`;
-  const lab=(p,q,txt,off)=>{const mx=(p[0]+q[0])/2+off[0],my=(p[1]+q[1])/2+off[1];return `<text x="${mx}" y="${my}" fill="#ff6b5e" font-size="13" font-weight="800" text-anchor="middle">${D(txt)}</text>`};
-  return `<svg viewBox="0 0 340 250" class="iso">${poly([1,5,6,2],'#22222a')}${poly([3,2,6,7],'#3b3b46')}${poly([4,5,6,7],'#2d2d36')}
-    ${bare?'':lab(pts[4],pts[5],a,[0,20])+lab(pts[5],pts[6],b,[-16,0])+lab(pts[5],pts[1],c,[16,14])}
-    ${bare?'':'<text x="170" y="242" fill="#8b8b95" font-size="11" text-anchor="middle">ابعاد به سانتی‌متر</text>'}</svg>`;
-}
-function contactsList(){
-  const out=[];footerAddrs().forEach(a=>(a.lines||[]).forEach(l=>{if(l.show===false)return;const v=String(l.value||'');const lab=String(l.label||'');
-    const ph=toLatin(v).match(/0[\d\-\s]{7,}/g);if(ph&&/تلفن|همراه|موبایل|فکس|تماس/.test(lab+v))ph.forEach(p=>out.push({type:'tel',label:lab||a.name||'',value:p.trim()}));
-    else if(/آدرس|کارخانه|دفتر/.test(lab)||v.length>18)out.push({type:'addr',label:lab,value:v})}));
-  return out;
-}
-function smartTop(title){
-  setTimeout(()=>{const b=document.getElementById('smShowBtn');if(b)b.onclick=()=>{SM.view='show';renderSmart();window.scrollTo({top:0})}},0);
-  return `<div class="smtop"><div class="smlogo"><img src="${appIcon()}" alt=""></div><div class="smcrumb">${title}</div><button class="smbtn red" id="smShowBtn">ویترین</button></div>`;
-}
-/* ---- product cut-out: remove a plain/uniform background around the product (runs on the device) ---- */
-function cutoutCanvas(src,tol){
-  const W=src.width,H=src.height,ctx=src.getContext('2d');const id=ctx.getImageData(0,0,W,H),d=id.data;
-  // background colour = median of the border pixels
-  const rs=[],gs=[],bs=[];const push=(x,y)=>{const i=(y*W+x)*4;rs.push(d[i]);gs.push(d[i+1]);bs.push(d[i+2])};
-  for(let x=0;x<W;x+=2){push(x,0);push(x,H-1)}for(let y=0;y<H;y+=2){push(0,y);push(W-1,y)}
-  const med=a=>{a.sort((p,q)=>p-q);return a[a.length>>1]};const R=med(rs),G=med(gs),B=med(bs);
-  const dist=i=>{const dr=d[i]-R,dg=d[i+1]-G,db=d[i+2]-B;return Math.sqrt(dr*dr*.3+dg*dg*.59+db*db*.11)*1.6};
-  // flood fill from the edges through background-like pixels
-  const bg=new Uint8Array(W*H);const st=new Int32Array(W*H);let sp=0;
-  const seed=p=>{if(!bg[p]&&dist(p*4)<tol){bg[p]=1;st[sp++]=p}};
-  for(let x=0;x<W;x++){seed(x);seed((H-1)*W+x)}for(let y=0;y<H;y++){seed(y*W);seed(y*W+W-1)}
-  while(sp){const p=st[--sp],x=p%W,y=(p/W)|0;
-    if(x>0)seed(p-1);if(x<W-1)seed(p+1);if(y>0)seed(p-W);if(y<H-1)seed(p+W)}
-  // keep only the largest solid object (drops crumbs and specks)
-  const lab=new Int32Array(W*H);let best=0,bestN=0,cur=0;
-  for(let p=0;p<W*H;p++){if(bg[p]||lab[p])continue;cur++;let n=0;sp=0;st[sp++]=p;lab[p]=cur;
-    while(sp){const q=st[--sp];n++;const x=q%W,y=(q/W)|0;
-      const tr=r=>{if(!bg[r]&&!lab[r]){lab[r]=cur;st[sp++]=r}};if(x>0)tr(q-1);if(x<W-1)tr(q+1);if(y>0)tr(q-W);if(y<H-1)tr(q+W)}
-    if(n>bestN){bestN=n;best=cur}}
-  if(!best)return null;
-  let x0=W,y0=H,x1=0,y1=0;
-  for(let p=0;p<W*H;p++){const keep=lab[p]===best;if(keep){const x=p%W,y=(p/W)|0;if(x<x0)x0=x;if(x>x1)x1=x;if(y<y0)y0=y;if(y>y1)y1=y}
-    // soft edge: half-transparent pixels next to the background
-    let a=keep?255:0;if(keep){const x=p%W,y=(p/W)|0;if((x>0&&lab[p-1]!==best)||(x<W-1&&lab[p+1]!==best)||(y>0&&lab[p-W]!==best)||(y<H-1&&lab[p+W]!==best))a=150}
-    d[p*4+3]=a}
-  ctx.putImageData(id,0,0);
-  const pad=6;const cw=x1-x0+1+pad*2,ch=y1-y0+1+pad*2;const out=document.createElement('canvas');out.width=cw;out.height=ch;
-  out.getContext('2d').drawImage(src,x0,y0,x1-x0+1,y1-y0+1,pad,pad,x1-x0+1,y1-y0+1);
-  out._ratio=bestN/(W*H);return out;
-}
-function canvasOf(img,max){const sc=Math.min(1,max/Math.max(img.width,img.height));const c=document.createElement('canvas');c.width=Math.max(1,Math.round(img.width*sc));c.height=Math.max(1,Math.round(img.height*sc));c.getContext('2d').drawImage(img,0,0,c.width,c.height);return c}
-function toAlphaUrl(c){let u=c.toDataURL('image/webp',.9);if(!u.startsWith('data:image/webp'))u=c.toDataURL('image/png');return u}
-function cutoutDialog(srcUrl,onDone){
-  const img=new Image();img.onload=()=>{
-    let tol=+(S.cutTol||40);let result=null;
-    modal(`<h3>استخراج محصول از عکس (حذف پس‌زمینه)</h3>
-      <p class="hint" style="font-size:13px">پس‌زمینه‌ی ساده (سفید، خاکستری یا یک‌رنگ) خودکار حذف می‌شود و فقط خود محصول باقی می‌ماند. اگر قسمتی از محصول پاک شد شدت را کم کنید؛ اگر پس‌زمینه باقی ماند زیادش کنید.</p>
-      <div class="cutgrid"><div><small>عکس اصلی</small><img src="${srcUrl}" alt=""></div><div><small>محصول استخراج‌شده</small><div class="checker"><img id="cutPrev" alt=""></div></div></div>
-      <label class="cutsl">شدت حذف پس‌زمینه: <b id="cutV">${D(tol)}</b><input type="range" id="cutT" min="8" max="110" value="${tol}"></label>
-      <p class="hint" id="cutMsg" style="margin:4px 0 0"></p>
-      <div class="row"><button class="btn primary" id="cutOk">استفاده از محصول استخراج‌شده</button><button class="btn" id="cutOrig">استفاده از عکس اصلی</button></div>`);
-    const run=()=>{const c=canvasOf(img,900);result=cutoutCanvas(c,tol);
-      if(!result){$('#cutPrev').removeAttribute('src');$('#cutMsg').textContent='محصولی پیدا نشد؛ شدت را کم کنید.';return}
-      $('#cutPrev').src=toAlphaUrl(result);$('#cutMsg').textContent=result._ratio<0.03?'به نظر می‌رسد بیشتر عکس پاک شده؛ شدت را کم کنید.':result._ratio>0.92?'پس‌زمینه تقریباً حذف نشد؛ شدت را بیشتر کنید یا عکسی با پس‌زمینه‌ی ساده‌تر بگیرید.':''};
-    let tm=null;$('#cutT').oninput=e=>{tol=+e.target.value;$('#cutV').textContent=D(tol);clearTimeout(tm);tm=setTimeout(run,120)};
-    $('#cutOk').onclick=()=>{if(!result){toast('ابتدا شدت را تنظیم کنید');return}S.cutTol=tol;closeModal();onDone(toAlphaUrl(result),true)};
-    $('#cutOrig').onclick=()=>{closeModal();onDone(srcUrl,false)};
-    setTimeout(run,30);
-  };img.src=srcUrl;
-}
-/* own photos for the dimension area of each smart-catalog model */
-function smartImgKeys(id){return ((S.smartImgs||{})[id]||[]).filter(k=>S.images[k])}
-const SMV_MODES=[['spin','چرخش سه‌بعدی محصول'],['tilt','کارت سه‌بعدی'],['box','مکعب سه‌بعدی چرخان'],['turn','چرخش ۳۶۰ (چند عکس)'],['still','ثابت']];
-function smartMode(m,ks){const v=(S.smartView||{})[m.id];if(v==='turn'&&ks.length<2)return 'tilt';return v||(ks.length>=3?'turn':((S.smartCut||{})[ks[0]]?'spin':'tilt'))}
-function smartVisual(m){
-  const ks=smartImgKeys(m.id);const sel=Math.min(SM.vis||0,Math.max(0,ks.length-1));const mode=ks.length?smartMode(m,ks):'';
-  let h='';
-  if(ks.length){
-    const src=k=>S.images[k];
-    const cut=k=>(S.smartCut||{})[k]?'cut':'';
-    if(mode==='spin'){
-      let n=nums(m.dims);const ratio=n.length>=3?Math.min(.55,Math.max(.12,Math.min(...n)/Math.max(...n))):.3;
-      const Wd=230,dep=Math.round(Wd*ratio),N=16;let L='';
-      for(let i=0;i<N;i++){const z=(i/(N-1)-.5)*dep;const edge=i===0||i===N-1;
-        L+=`<img class="${cut(ks[sel])}" src="${src(ks[sel])}" alt="" style="transform:${i===0?`rotateY(180deg) translateZ(${-z}px)`:`translateZ(${z}px)`};${edge?'':`filter:brightness(${.42+.18*Math.sin(i/(N-1)*Math.PI)})`}">`}
-      h+=`<div class="sm3d smspinw" data-zoom="${ks[sel]}"><div class="smspin" style="width:${Wd}px">${L}</div><i class="smshadow"></i><small class="smhint">برای چرخاندن، بکشید</small></div>`;
-    }
-    else if(mode==='still')h+=`<img class="smbig ${cut(ks[sel])}" data-zoom="${ks[sel]}" src="${src(ks[sel])}" alt="">`;
-    else if(mode==='tilt')h+=`<div class="sm3d" data-zoom="${ks[sel]}"><div class="smtilt"><img class="${cut(ks[sel])}" src="${src(ks[sel])}" alt=""></div><i class="smshadow"></i><small class="smhint">برای چرخاندن، بکشید</small></div>`;
-    else if(mode==='turn')h+=`<div class="sm3d smturn" data-zoom="${ks[0]}"><div class="smframes">${ks.map((k,i)=>`<img class="${i===0?'on':''} ${cut(k)}" src="${src(k)}" alt="">`).join('')}</div><i class="smshadow"></i><small class="smhint">برای چرخاندن، به چپ و راست بکشید</small></div>`;
-    else if(mode==='box'){
-      let n=nums(m.dims);if(n.length<3)n=[40,20,20];if(m.unit==='متر مربع'){const s=[...n].sort((a,b)=>b-a);n=[s[0],s[2],s[1]]}
-      const mx=Math.max(...n),k=170/mx;const W=n[0]*k,H=n[1]*k,Dp=n[2]*k;
-      const f=i=>src(ks[(sel+i)%ks.length]);
-      const face=(cls,w,h,tr,img,dim)=>`<div class="fc ${cls}" style="width:${w}px;height:${h}px;margin:${-h/2}px 0 0 ${-w/2}px;transform:${tr};background-image:url('${img}');${dim?'filter:brightness(.78)':''}"></div>`;
-      h+=`<div class="sm3d smboxw" data-zoom="${ks[0]}"><div class="smbox" style="--w:${W}px">${
-        face('f',W,H,`translateZ(${Dp/2}px)`,f(0))+face('b',W,H,`rotateY(180deg) translateZ(${Dp/2}px)`,f(0))+
-        face('r',Dp,H,`rotateY(90deg) translateZ(${W/2}px)`,f(1),1)+face('l',Dp,H,`rotateY(-90deg) translateZ(${W/2}px)`,f(1),1)+
-        face('t',W,Dp,`rotateX(90deg) translateZ(${H/2}px)`,f(2),0)+face('u',W,Dp,`rotateX(-90deg) translateZ(${H/2}px)`,f(2),1)}</div><i class="smshadow"></i><small class="smhint">برای چرخاندن، بکشید</small></div>`;
-    }
-    if(ks.length>1&&mode!=='turn')h+=`<div class="smthumbs">${ks.map((k,i)=>`<button class="smth ${i===sel?'on':''}" data-vis="${i}"><img class="${cut(k)}" src="${S.images[k]}" alt=""></button>`).join('')}</div>`;
-  }else h+=m.img?`<img class="smbig" data-zoom="${m.img}" src="${S.images[m.img]}" alt="">`:isoBox(m.dims,m.unit==='متر مربع',true);
-  if(!VIEWER){
-    if(ks.length)h+=`<div class="smmodes">${SMV_MODES.map(([v,l])=>`<button class="smchip ${mode===v?'on':''}" data-mode="${v}" ${v==='turn'&&ks.length<2?'disabled title="برای چرخش ۳۶۰ حداقل ۲ عکس (بهتر ۸ تا ۲۴ عکس دور تا دور محصول) لازم است"':''}>${l}</button>`).join('')}</div>`;
-    h+=`<div class="smup"><button class="smbtn" id="smUp">＋ آپلود عکس‌های ابعاد این محصول</button>${ks.length?`<button class="smbtn" id="smCut">${(S.smartCut||{})[ks[sel]]?'استخراج دوباره':'استخراج محصول (حذف پس‌زمینه)'}</button><button class="smbtn" id="smDel">حذف این عکس</button>`:''}<small>${ks.length?`${D(ks.length)} عکس. «کارت سه‌بعدی» و «مکعب چرخان» با یک عکس هم کار می‌کنند؛ برای «چرخش ۳۶۰» از دور تا دور محصول چند عکس پشت‌سرهم بگیرید و به ترتیب آپلود کنید.`:'یک یا چند عکس آپلود کنید؛ عکس‌ها به‌صورت سه‌بعدی و چرخان نمایش داده می‌شوند.'}</small></div>`;
-  }
-  return h;
-}
-function wireSmartVisual(p,m){
-  clearInterval(SM.timer);cancelAnimationFrame(SM.raf);
-  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  p.querySelectorAll('.smth').forEach(b=>b.onclick=()=>{SM.vis=+b.dataset.vis;renderSmart()});
-  p.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{S.smartView=S.smartView||{};S.smartView[m.id]=b.dataset.mode;save();renderSmart()});
-  const zoom=el=>{const k=el.dataset.zoom;const ov=document.createElement('div');ov.className='smzoom';ov.innerHTML=`<img src="${S.images[k]}" alt=""><span>✕</span>`;ov.onclick=()=>ov.remove();document.body.appendChild(ov)};
-  const big=p.querySelector('.smbig');if(big)big.onclick=()=>zoom(big);
-  // drag-to-rotate + auto rotation for the 3D views
-  const box=p.querySelector('.sm3d');
-  if(box){
-    const tilt=box.querySelector('.smtilt'),cube=box.querySelector('.smbox'),spin=box.querySelector('.smspin'),frames=[...box.querySelectorAll('.smframes img')];
-    let ang=0,drag=null,moved=0,last=performance.now(),idle=0;
-    const apply=()=>{
-      if(tilt)tilt.style.transform=`rotateY(${Math.sin(ang/57.3)*38}deg) rotateX(${Math.cos(ang/40)*7}deg)`;
-      if(cube)cube.style.transform=`rotateX(-20deg) rotateY(${ang}deg)`;
-      if(spin)spin.style.transform=`rotateX(-6deg) rotateY(${ang}deg)`;
-      if(frames.length){const n=frames.length;const i=((Math.round(ang/(360/n))%n)+n)%n;frames.forEach((f,j)=>f.classList.toggle('on',j===i))}
-    };
-    const tick=now=>{const dt=Math.min(64,now-last);last=now;if(!drag&&!reduce&&now>idle)ang+=dt*(frames.length?0.06:spin?0.07:0.05);apply();SM.raf=requestAnimationFrame(tick)};
-    apply();SM.raf=requestAnimationFrame(tick);
-    box.addEventListener('pointerdown',e=>{drag={x:e.clientX,a:ang};moved=0;box.setPointerCapture(e.pointerId)});
-    box.addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-drag.x;moved=Math.max(moved,Math.abs(dx));ang=drag.a-dx*0.9;apply()});
-    const end=()=>{if(!drag)return;drag=null;idle=performance.now()+2500;if(moved<5)zoom(box)};
-    box.addEventListener('pointerup',end);box.addEventListener('pointercancel',()=>{drag=null});
-  }
-  const up=p.querySelector('#smUp');if(up)up.onclick=()=>{const inp=document.createElement('input');inp.type='file';inp.accept='image/*';inp.multiple=true;
-    inp.onchange=async()=>{const fs=[...inp.files].sort((a,b)=>a.name.localeCompare(b.name,undefined,{numeric:true}));if(!fs.length)return;
-      if(fs.length===1){const u=await readImageUrl(fs[0]);if(!u)return;cutoutDialog(u,(url,cut)=>{addSmartImage(m.id,url,cut);S.smartView=S.smartView||{};if(cut)S.smartView[m.id]='spin';SM.vis=smartImgKeys(m.id).length-1;save();renderSmart();toast(cut?'محصول استخراج شد و به‌صورت سه‌بعدی می‌چرخد':'عکس اضافه شد')});return}
-      toast('در حال استخراج محصول از '+D(fs.length)+' عکس…');let ok=0;
-      for(const f of fs){const u=await readImageUrl(f);if(!u)continue;const img=await new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.src=u});const c=cutoutCanvas(canvasOf(img,900),+(S.cutTol||40));
-        if(c&&c._ratio>0.03&&c._ratio<0.92){addSmartImage(m.id,toAlphaUrl(c),true);ok++}else addSmartImage(m.id,u,false)}
-      S.smartView=S.smartView||{};if(ok)S.smartView[m.id]=fs.length>=3?'turn':'spin';SM.vis=0;save();renderSmart();toast(`${D(fs.length)} عکس اضافه شد؛ محصول از ${D(ok)} عکس استخراج شد`)};inp.click()};
-  const cutb=p.querySelector('#smCut');if(cutb)cutb.onclick=()=>{const ks=smartImgKeys(m.id);const k=ks[Math.min(SM.vis||0,ks.length-1)];
-    cutoutDialog(S.images[k],(url,cut)=>{if(!cut)return;S.images[k]=url;S.smartCut=S.smartCut||{};S.smartCut[k]=1;S.smartView=S.smartView||{};if(smartMode(m,ks)==='still'||smartMode(m,ks)==='tilt')S.smartView[m.id]='spin';save();renderSmart();toast('محصول استخراج شد')})};
-  const del=p.querySelector('#smDel');if(del)del.onclick=()=>confirmBox('حذف عکس','این عکس از کاتالوگ هوشمند حذف شود؟','حذف',()=>{const ks=smartImgKeys(m.id);const k=ks[Math.min(SM.vis||0,ks.length-1)];S.smartImgs[m.id]=ks.filter(x=>x!==k);delete S.images[k];if(!S.smartImgs[m.id].length)delete S.smartImgs[m.id];SM.vis=0;save();renderSmart()});
-}
-function readImageUrl(f){return new Promise(res=>{if(!/^image\//.test(f.type)){res(null);return}const r=new FileReader();r.onload=()=>{const img=new Image();img.onload=()=>{const c=canvasOf(img,1100);const x=document.createElement('canvas');x.width=c.width;x.height=c.height;const g=x.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,x.width,x.height);g.drawImage(c,0,0);res(x.toDataURL('image/jpeg',.88))};img.onerror=()=>res(null);img.src=r.result};r.readAsDataURL(f)})}
-function addSmartImage(id,url,cut){const key='sm'+Date.now().toString(36)+Math.random().toString(36).slice(2,5);S.images[key]=url;S.smartImgs=S.smartImgs||{};(S.smartImgs[id]=S.smartImgs[id]||[]).push(key);if(cut){S.smartCut=S.smartCut||{};S.smartCut[key]=1}return key}
-async function storeSmartImage(f,id){const u=await readImageUrl(f);if(u)addSmartImage(id,u,false)}
-/* ---------- SHOWCASE (ویترین سینمایی) — scroll story in the style of a luxury product site ---------- */
-const CUTCACHE={};
-function cutImg(key){
-  if(!key||!S.images[key])return Promise.resolve(null);
-  if((S.smartCut||{})[key])return Promise.resolve(S.images[key]);
-  if(CUTCACHE[key])return Promise.resolve(CUTCACHE[key]);
-  return new Promise(res=>{const im=new Image();im.onload=()=>{try{const c=cutoutCanvas(canvasOf(im,560),+(S.cutTol||40));CUTCACHE[key]=c&&c._ratio>0.04&&c._ratio<0.93?toAlphaUrl(c):S.images[key]}catch(e){CUTCACHE[key]=S.images[key]}res(CUTCACHE[key])};im.onerror=()=>res(null);im.src=S.images[key]});
-}
-async function showcaseAssets(models){
-  const fams=[];const seen=new Set();
-  models.forEach(m=>{if(seen.has(m.fam))return;seen.add(m.fam);const own=smartImgKeys(m.id);const any=models.filter(x=>x.fam===m.fam);
-    const withOwn=any.find(x=>smartImgKeys(x.id).length);const withImg=any.find(x=>x.img);
-    fams.push({fam:m.fam,name:m.famName,count:any.length,min:Math.min(...any.map(x=>x.min)),model:withOwn||withImg||m,key:withOwn?smartImgKeys(withOwn.id)[0]:(withImg?withImg.img:null)})});
-  // featured: a model with the user's own cut-out photos, else the first family that has a photo
-  const featM=models.find(m=>smartImgKeys(m.id).some(k=>(S.smartCut||{})[k]))||models.find(m=>smartImgKeys(m.id).length)||(fams.find(f=>f.key)||{}).model||models[0];
-  const featKey=smartImgKeys(featM.id)[0]||featM.img;
-  const urls=await Promise.all([cutImg(featKey),...fams.map(f=>cutImg(f.key))]);
-  return {fams,feat:featM,featImg:urls[0],famImgs:urls.slice(1)};
-}
-async function renderShowcase(p,models){
-  if(!models.length){SM.view='home';return renderSmart()}
-  p.innerHTML=`<div class="scx"><div class="scload">در حال آماده‌سازی ویترین…</div></div>`;
-  const A=await showcaseAssets(models);if(SM.view!=='show'||!document.body.contains(p))return;
-  const brand=esc(S.settings.company||'آراکس');const latin='ARAX';const F=A.feat;const FI=A.featImg;
-  const colors=[...new Set(models.flatMap(m=>m.prices.map(x=>x.label)).filter(l=>l&&Object.keys(COLOR_HEX).some(c=>l.includes(c))))];
-  const cts=contactsList();const w=footerWebsite();
-  const famCards=A.fams.map((f,i)=>`<button class="scfam rv" data-fam="${esc(f.fam)}" style="--d:${i*70}ms">${A.famImgs[i]?`<img src="${A.famImgs[i]}" alt="">`:`<span class="scisob">${isoBox(f.model.dims,f.model.unit==='متر مربع',true)}</span>`}<b>${esc(f.name)}</b></button>`).join('');
-  const img=(cls,extra='')=>FI?`<img class="${cls}" src="${FI}" alt="${esc(F.title)}" ${extra}>`:`<div class="${cls} scisob">${isoBox(F.dims,F.unit==='متر مربع',true)}</div>`;
-  p.innerHTML=`<div class="scx" id="scx">
-    <nav class="scnav"><div class="scbrand"><img src="${appIcon()}" alt=""><span>${latin}</span></div>
-      <div class="sclinks"><a data-go="sc-coll">محصولات</a><a data-go="sc-build">ساختار</a><a data-go="sc-story">داستان ما</a><a data-go="sc-contact">تماس</a></div>
-      <button class="scgold" id="scFinder">کاتالوگ هوشمند</button></nav>
-    <button class="scarrow r" data-step="-1" aria-label="قبلی">›</button><button class="scarrow l" data-step="1" aria-label="بعدی">‹</button>
-    <section class="sc sc-hero" id="sc-hero"><div class="scglow"></div>
-      <div class="sccopy rv"><small class="sckick">${latin} · ${esc(S.settings.month||'')} ${D(S.settings.year||'')}</small><h1>${brand}</h1><p>محصولات بتنی ممتاز؛ سنگفرش، جدول و بلوک با ماشین‌آلات تمام اتوماتیک</p><button class="scgold" data-go="sc-coll">مشاهده‌ی محصولات</button></div>
-      <div class="scstage" data-par="hero">${img('scp')}</div><div class="scfloor"></div></section>
-    <section class="sc sc-sig" id="sc-sig"><div class="sctitle rv"><small class="sckick">محصول ویژه</small><h2>${D(esc(F.title))}</h2></div>
-      <div class="scstage" data-par="sig">${img('scp big')}</div><div class="scfloor"></div>
-</section>
-    <section class="sc sc-macro" id="sc-macro"><div class="scmacro" data-par="macro">${FI?`<img src="${FI}" alt="">`:''}</div><div class="scmacrotxt rv"><small class="sckick">جزئیات</small><h2>بافت یکنواخت، لبه‌های دقیق</h2><p>تراکم بالا و سطح یکدست؛ حاصل پرس و ویبره‌ی تمام اتوماتیک.</p></div></section>
-    <section class="sc sc-build" id="sc-build"><div class="sctitle rv"><small class="sckick">ساختار محصول</small><h2>نمای لایه‌به‌لایه</h2></div>
-      <div class="scexp" data-par="exp"><div class="scl l1"><i></i><span>لایه‌ی رویه — رنگی و مقاوم در برابر سایش</span></div><div class="scl l2"><i></i><span>لایه‌ی میانی — اتصال یکپارچه‌ی دو لایه</span></div><div class="scl l3"><i></i><span>لایه‌ی زیرین — بتن پرمقاومت باربر</span></div></div></section>
-    <section class="sc sc-coll" id="sc-coll"><div class="sctitle rv"><small class="sckick">مجموعه‌ی محصولات</small><h2>${esc(S.smartLabel||'کاتالوگ هوشمند')}</h2><p>یک گروه را انتخاب کنید تا محصولات آن را ببینید.</p></div><div class="scfams">${famCards}</div></section>
-    <section class="sc sc-story" id="sc-story"><div class="sctitle rv"><small class="sckick">داستان ما</small><h2>ساخته‌شده فراتر از معمول</h2><p class="scghost">QUALITY · PRECISION · DURABILITY</p></div>
-      <p class="scquote rv">تولید شده با ماشین‌آلات تمام اتوماتیک REKERS آلمان؛ با کنترل کیفیت در تمام مراحل تولید.</p></section>
-    <section class="sc sc-step" id="sc-step"><div class="sctitle rv left"><h2>قدم بگذارید<br>به دنیای ${latin}</h2><button class="scgold" id="scFinder2">مشاهده‌ی محصولات</button></div>
-      <div class="scplat"><div class="scring"></div><div class="scring r2"></div><div class="scstage" data-par="plat">${img('scp')}</div></div></section>
-    <section class="sc sc-contact" id="sc-contact"><canvas class="scparticles"></canvas>
-      <div class="sccontact rv"><div class="scbrand big"><img src="${appIcon()}" alt=""><span>${brand}</span></div>
-        <div class="sccols">${cts.filter(c=>c.type==='addr').map(c=>`<p>${D(esc((c.label?c.label+': ':'')+c.value))}</p>`).join('')}${cts.filter(c=>c.type==='tel').map(c=>`<a href="tel:${esc(c.value.replace(/[^\d+]/g,''))}" dir="ltr">${D(esc(c.value))}<small>${esc(c.label)}</small></a>`).join('')}</div>
-        ${w?`<a class="scweb" href="https://${esc(w.replace(/^https?:\/\//,''))}" target="_blank" rel="noopener">${esc(w)}</a>`:''}</div></section>
-  </div>`;
-  wireShowcase(p);
-}
-function wireShowcase(p){
-  const root=p.querySelector('#scx');if(!root)return;
-  const goFinder=fam=>{SM.view='home';if(fam){SM.fam=fam;SM.color='all';SM.dims='all'}renderSmart();p.scrollIntoView({block:'start'})};
-  root.querySelector('#scFinder').onclick=()=>goFinder();root.querySelector('#scFinder2').onclick=()=>goFinder();
-  root.querySelectorAll('.scfam').forEach(b=>b.onclick=()=>goFinder(b.dataset.fam));
-  root.querySelectorAll('[data-go]').forEach(a=>a.onclick=()=>{const s=root.querySelector('#'+a.dataset.go);if(s)s.scrollIntoView({behavior:'smooth',block:'start'})});
-  const secs=[...root.querySelectorAll('.sc')];
-  root.querySelectorAll('.scarrow').forEach(b=>b.onclick=()=>{const mid=innerHeight*.45;let i=secs.findIndex(s=>{const r=s.getBoundingClientRect();return r.top<=mid&&r.bottom>mid});if(i<0)i=0;const j=Math.max(0,Math.min(secs.length-1,i+(+b.dataset.step)));secs[j].scrollIntoView({behavior:'smooth',block:'start'})});
-  // reveal on view + counters
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target);
-    e.target.querySelectorAll('[data-count]').forEach(n=>{const to=+n.dataset.count;const t0=performance.now();const st=now=>{const k=Math.min(1,(now-t0)/1200);n.textContent=D(Math.round(to*(1-Math.pow(1-k,3))));if(k<1)requestAnimationFrame(st)};requestAnimationFrame(st)})}),{threshold:.2});
-  root.querySelectorAll('.rv,.scstats>div').forEach(el=>io.observe(el));
-  // scroll-linked motion
-  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const par=[...root.querySelectorAll('[data-par]')];
-  const frame=()=>{
-    const vh=innerHeight;
-    par.forEach(el=>{const sec=el.closest('.sc');const r=sec.getBoundingClientRect();const pr=Math.max(0,Math.min(1,(vh-r.top)/(vh+r.height)));const c=pr-.5;const kind=el.dataset.par;
-      if(reduce){el.style.transform='';return}
-      if(kind==='hero')el.style.transform=`translateY(${c*-60}px) rotate(${c*-14}deg) scale(${1.02-Math.abs(c)*.25})`;
-      else if(kind==='sig')el.style.transform=`perspective(900px) rotateY(${c*70}deg) rotateZ(${c*-8}deg) scale(${1.05-Math.abs(c)*.3})`;
-      else if(kind==='macro')el.style.transform=`scale(${2.2+c*.9}) translate(${c*-12}%,${c*6}%) rotate(${c*-6}deg)`;
-      else if(kind==='plat')el.style.transform=`translateY(${-14+Math.sin(performance.now()/700)*8}px) rotateY(${(performance.now()/40)%360}deg)`;
-      else if(kind==='exp'){const s=Math.max(0,Math.min(1,(pr-.25)*2.2));el.style.setProperty('--s',s.toFixed(3))}
-    });
-    SM.raf=requestAnimationFrame(frame);
-  };
-  cancelAnimationFrame(SM.raf);SM.raf=requestAnimationFrame(frame);
-  // particles in the closing section
-  const cv=root.querySelector('.scparticles');if(cv&&!reduce){const ctx=cv.getContext('2d');let pts=[];
-    const size=()=>{cv.width=cv.clientWidth;cv.height=cv.clientHeight;pts=Array.from({length:70},()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,s:2+Math.random()*7,v:.15+Math.random()*.5,a:Math.random()*6.28,r:(Math.random()-.5)*.02,c:Math.random()<.5?'#8a6a45':'#5b5b62'}))};size();
-    const draw=()=>{if(!document.body.contains(cv))return;ctx.clearRect(0,0,cv.width,cv.height);pts.forEach(q=>{q.y-=q.v;q.a+=q.r;if(q.y<-10){q.y=cv.height+10;q.x=Math.random()*cv.width}ctx.save();ctx.translate(q.x,q.y);ctx.rotate(q.a);ctx.fillStyle=q.c;ctx.globalAlpha=.7;ctx.fillRect(-q.s/2,-q.s/2,q.s,q.s*.7);ctx.restore()});requestAnimationFrame(draw)};draw();}
-}
-function renderSmart(){
-  clearInterval(SM.timer);cancelAnimationFrame(SM.raf);
-  const p=$('#smartPanel');if(!p)return;const models=smartModels();
-  if(SM.view==='model'){const m=models.find(x=>x.id===SM.id);if(m)return renderSmartModel(p,m,models);SM.view='home'}
-  if(SM.view==='show')return renderShowcase(p,models);
-  const fams=[...new Map(models.map(m=>[m.fam,m.famName])).entries()];
-  if(SM.fam!=='all'&&!fams.some(f=>f[0]===SM.fam))SM.fam='all';
-  const list=models.filter(m=>SM.fam==='all'||m.fam===SM.fam);
-  p.innerHTML=`<div class="smart">${smartTop(esc(S.smartLabel||'کاتالوگ هوشمند'))}
-    <div class="smcard"><div class="smchips">${[['all','همه'],...fams].map(([v,l])=>`<button class="smchip ${SM.fam===v?'on':''}" data-k="fam" data-v="${esc(v)}">${esc(l)}</button>`).join('')}</div></div>
-    <div class="smgal">${list.map(m=>{const k=smartImgKeys(m.id)[0]||m.img;const cut=k&&(S.smartCut||{})[k];return `<button class="smtile" data-id="${esc(m.id)}"><span class="smtimg">${k?`<img class="${cut?'cut':''}" src="${S.images[k]}" alt="">`:isoBox(m.dims,m.unit==='متر مربع',true)}</span><b>${D(esc(m.title))}</b></button>`}).join('')||'<div class="smempty">محصولی نیست.</div>'}</div></div>`;
-  p.querySelectorAll('.smchip').forEach(b=>b.onclick=()=>{SM.fam=b.dataset.v;renderSmart()});
-  p.querySelectorAll('.smtile').forEach(b=>b.onclick=()=>{SM.view='model';SM.id=b.dataset.id;SM.vis=0;renderSmart();p.scrollIntoView({block:'start'})});
-}
-/* ---------- technical data + CAD drawings for every product (generated from the dimensions) ---------- */
-function prodKind(m){const s=m.famName+' '+m.name+' '+m.title;if(/نیوجرسی/.test(s))return 'nj';if(/بلوک|آجر/.test(s))return /آجر/.test(m.name)?'brick':'block';if(m.unit==='متر مربع')return 'paver';if(m.unit==='قالب'||/جدول/.test(m.name))return 'curb';return 'box'}
-function prodGeom(m){
-  const k=prodKind(m);let n=nums(m.dims).filter(x=>x>0);const nm=toLatin(m.name+' '+m.title);
-  let L,W,H,T;
-  if(k==='block'||k==='brick'){
-    if(n.length<3)n=[40,20,20];L=Math.max(...n);const rest=n.slice();rest.splice(rest.indexOf(L),1);
-    const tag=(nm.match(/(?:بلوک|آجر)\s*(\d+(?:\.\d+)?)/)||[])[1];let wi=tag?rest.findIndex(x=>Math.abs(x-parseFloat(tag))<0.6):-1;if(wi<0)wi=1;
-    W=rest[wi];H=rest[1-wi];if(k==='brick'){W=rest[0];H=rest[1];if(W<H)[W,H]=[H,W]}
-    const shells=/دوجداره/.test(m.dims+m.name)?2:/سه\s*‌?جداره/.test(m.dims+m.name)?3:/چهار\s*‌?جداره/.test(m.dims+m.name)?4:(k==='brick'?0:3);
-    return {k,L,W,H,shells};
-  }
-  if(k==='paver'){if(n.length<3)n=[20,10,6];const sr=[...n].sort((a,b)=>b-a);L=sr[0];W=sr[1];T=sr[2];return {k,L,W,H:T,shape:/هشت/.test(m.title)?'oct':'rect',pattern:n.length<3||!/\d/.test(m.dims)?m.dims||m.title:''}}
-  if(k==='curb'){if(n.length<3)n=[15,30,50];const sr=[...n].sort((a,b)=>b-a);L=sr[0];H=sr[1];W=sr[2];return {k,L,W,H}}
-  if(k==='nj'){n=n.filter(x=>x>=15);L=Math.max(...n,400);H=n.includes(100)?100:Math.max(...n.filter(x=>x!==L),80);W=n.includes(70)?70:Math.min(...n);return {k,L,W,H,slope:/نیم/.test(m.title)?'half':/شیب/.test(m.title)?'end':''}}
-  if(n.length<3)n=[40,20,20];const sr=[...n].sort((a,b)=>b-a);return {k,L:sr[0],W:sr[2],H:sr[1]};
-}
-function prodSpecs(m){
-  const g=prodGeom(m);const f=x=>(Math.round(x*10)/10).toLocaleString('en-US');const rows=[];
-  const kindName={block:'بلوک سیمانی توخالی',brick:'آجر سیمانی',paver:'سنگفرش بتنی',curb:'جدول بتنی',nj:'حفاظ بتنی نیوجرسی',box:'قطعه‌ی بتنی'}[g.k];
-  rows.push(['نوع محصول',kindName],['گروه',m.famName]);
-  if(g.k==='paver'){rows.push(['طول',f(g.L)+' سانتی‌متر'],['عرض',f(g.W)+' سانتی‌متر'],['ضخامت',f(g.H)+' سانتی‌متر']);if(g.pattern)rows.push(['طرح',g.pattern]);rows.push(['تعداد در هر متر مربع',f(10000/(g.L*g.W))+' عدد (تقریبی)'],['ساختار','دولایه: رویه‌ی رنگی + لایه‌ی زیرین'])}
-  else if(g.k==='curb'){rows.push(['طول',f(g.L)+' سانتی‌متر'],['ارتفاع',f(g.H)+' سانتی‌متر'],['ضخامت',f(g.W)+' سانتی‌متر'],['تعداد در هر متر طول',f(100/g.L)+' قالب'])}
-  else if(g.k==='nj'){rows.push(['طول',f(g.L)+' سانتی‌متر'],['ارتفاع',f(g.H)+' سانتی‌متر'],['عرض پایه',f(g.W)+' سانتی‌متر'])}
-  else{rows.push(['طول',f(g.L)+' سانتی‌متر'],['ضخامت (عرض دیوار)',f(g.W)+' سانتی‌متر'],['ارتفاع',f(g.H)+' سانتی‌متر']);if(g.shells)rows.push(['تعداد جداره',D(g.shells)+' جداره ('+D(g.shells-1)+' ردیف حفره)']);if(g.k==='block'||g.k==='brick')rows.push(['مصرف در هر متر مربع دیوار',f(10000/(g.L*g.H))+' عدد (بدون ملات)'],['حجم ظاهری',f(g.L*g.W*g.H/1000)+' لیتر'])}
-  if(m.weight)rows.push(['وزن',m.weight]);
-  const capL=String(m.cap||'').split(/\n/).map(x=>x.trim()).filter(Boolean);
-  capL.forEach((c,i)=>{const mm=toLatin(c).match(/(\d+)\s*×\s*(\d+)\s*پالت/);rows.push([mm?(i===0?'ظرفیت تریلی':'ظرفیت جرثقیل'):'ظرفیت پالت',mm?`${mm[2]} پالت × ${mm[1]} عدد = ${toLatin(c).match(/^(\d+)/)?toLatin(c).match(/^(\d+)/)[1]:''} عدد`:c])});
-  return rows;
-}
-/* drawing primitives in centimetres: poly, dashed poly, dimension lines, text */
-function cadModel(m){
-  const g=prodGeom(m);const P=[],DM=[],TX=[];const gap=Math.max(g.L,g.W,g.H)*0.32+16;
-  const rect=(x,y,w,h,o={})=>P.push(Object.assign({pts:[[x,y],[x+w,y],[x+w,y+h],[x,y+h]],closed:1},o));
-  const line=(x1,y1,x2,y2,o={})=>P.push(Object.assign({pts:[[x1,y1],[x2,y2]]},o));
-  const dim=(x1,y1,x2,y2,off,txt)=>DM.push({x1,y1,x2,y2,off,txt:txt||String(Math.round(Math.hypot(x2-x1,y2-y1)*10)/10)});
-  const label=(x,y,txt,en)=>TX.push({x,y,txt,en});
-  // layout: front view at origin, top view above it, side view to the right
-  const fx=0,fy=0,tyO=g.H+gap,sx=g.L+gap;
-  if(g.k==='nj'){
-    const z=Math.max(1,Math.min(3,g.L/(g.W*2.2)));const b0=g.W/2,k0=g.H/81,top0=Math.max(7.5,b0*0.25);
-    const b=b0*z,h=g.H*z,toe=7.6*k0*z,brk=33*k0*z,mid=(b0-17.8*(g.W/61))*z,top=top0*z;const sx2=sx+20;
-    const prof=[[-b,0],[b,0],[b,toe],[mid,brk],[top,h],[-top,h],[-mid,brk],[-b,toe]].map(([x,y])=>[x+sx2+b,y]);
-    P.push({pts:prof,closed:1});label(sx2+b,-22*z/1.5,z>1?'برش عرضی (بزرگ‌نمایی)':'برش عرضی','SECTION');
-    dim(sx2,0,sx2+2*b,0,-8*z/1.5,String(g.W));dim(sx2+2*b,0,sx2+2*b,h,10*z/1.5,String(g.H));dim(sx2+b-top,h,sx2+b+top,h,8*z/1.5,String(Math.round(top0*2*10)/10));
-    rect(fx,fy,g.L,g.H);line(fx,toe,fx+g.L,toe,{dash:1});line(fx,brk,fx+g.L,brk,{dash:1});
-    [0.04,0.96].forEach(r=>line(fx+g.L*r,0,fx+g.L*r,g.H,{dash:1}));
-    dim(fx,0,fx+g.L,0,-8);dim(fx,0,fx,g.H,-8);label(fx+g.L/2,-24,'نمای روبرو','FRONT VIEW');
-    rect(fx,tyO,g.L,g.W);line(fx,tyO+g.W/2-top,fx+g.L,tyO+g.W/2-top);line(fx,tyO+g.W/2+top,fx+g.L,tyO+g.W/2+top);
-    dim(fx,tyO,fx,tyO+g.W,-8);label(fx+g.L/2,tyO+g.W+12,'نمای بالا','TOP VIEW');
-  }else if(g.k==='curb'){
-    rect(fx,fy,g.L,g.H);line(fx,g.H-2,fx+g.L,g.H-2,{dash:1});dim(fx,0,fx+g.L,0,-8);dim(fx+g.L,0,fx+g.L,g.H,8);label(fx+g.L/2,-22,'نمای روبرو','FRONT VIEW');
-    const c=Math.min(3,g.W*0.25);P.push({pts:[[sx,0],[sx+g.W,0],[sx+g.W,g.H-c],[sx+g.W-c,g.H],[sx,g.H]],closed:1});line(sx,g.H-3,sx+g.W,g.H-3,{dash:1});
-    dim(sx,0,sx+g.W,0,-8);label(sx+g.W/2,-22,'برش','SECTION');
-    rect(fx,tyO,g.L,g.W);line(fx,tyO+g.W-c,fx+g.L,tyO+g.W-c);dim(fx,tyO,fx,tyO+g.W,-8);label(fx+g.L/2,tyO+g.W+12,'نمای بالا','TOP VIEW');
-  }else if(g.k==='paver'){
-    const b=Math.min(0.6,g.L*0.04);const top1=g.H-1;
-    if(g.shape==='oct'){const c=g.L*0.29;P.push({pts:[[c,0],[g.L-c,0],[g.L,c],[g.L,g.W-c],[g.L-c,g.W],[c,g.W],[0,g.W-c],[0,c]].map(([x,y])=>[x+fx,y+tyO]),closed:1})}
-    else{rect(fx,tyO,g.L,g.W);rect(fx+b,tyO+b,g.L-2*b,g.W-2*b,{thin:1})}
-    dim(fx,tyO+g.W,fx+g.L,tyO+g.W,8);dim(fx,tyO,fx,tyO+g.W,-8);label(fx+g.L/2,tyO+g.W+16,g.pattern?('نمای بالا — طرح '+g.pattern):'نمای بالا','TOP VIEW');
-    rect(fx,fy,g.L,g.H);line(fx,top1,fx+g.L,top1,{dash:1});dim(fx,0,fx+g.L,0,-8);dim(fx+g.L,0,fx+g.L,g.H,8);dim(fx+g.L,top1,fx+g.L,g.H,18,'1');label(fx+g.L/2,-22,'نمای روبرو — دولایه','FRONT VIEW');
-    rect(sx,0,g.W,g.H);line(sx,top1,sx+g.W,top1,{dash:1});dim(sx,0,sx+g.W,0,-8);label(sx+g.W/2,-22,'نمای جانبی','SIDE VIEW');
-  }else{
-    // block / brick / generic box with cavities
-    rect(fx,fy,g.L,g.H);dim(fx,0,fx+g.L,0,-8);dim(fx+g.L,0,fx+g.L,g.H,8);label(fx+g.L/2,-22,'نمای روبرو','FRONT VIEW');
-    rect(sx,0,g.W,g.H);dim(sx,0,sx+g.W,0,-8);label(sx+g.W/2,-22,'نمای جانبی','SIDE VIEW');
-    rect(fx,tyO,g.L,g.W);dim(fx,tyO+g.W,fx+g.L,tyO+g.W,8);dim(fx,tyO,fx,tyO+g.W,-8);label(fx+g.L/2,tyO+g.W+16,'نمای بالا','TOP VIEW');
-    if(g.shells>=2){
-      const rows=g.shells-1,cols=g.L>=45?3:2;const tw=Math.max(1.8,Math.min(3.2,g.W*0.13)),te=Math.max(2,Math.min(3.2,g.L*0.06));
-      const cw=(g.W-g.shells*tw)/rows,cl=(g.L-(cols+1)*te)/cols,bot=g.H>12?3:0;
-      for(let r=0;r<rows;r++)for(let c=0;c<cols;c++){
-        const off=(rows>1&&r%2===1&&cols>2)?cl/2+te/2:0;let x=te+c*(cl+te)+off;let wdt=cl;if(x+wdt>g.L-te){wdt=g.L-te-x}if(wdt<2)continue;
-        const y=tw+r*(cw+tw);rect(fx+x,tyO+y,wdt,cw,{thin:1});
-        if(r===0){line(fx+x,bot,fx+x,g.H,{dash:1});line(fx+x+wdt,bot,fx+x+wdt,g.H,{dash:1})}
-      }
-      line(fx,bot,fx+g.L,bot,{dash:1});
-      for(let r=0;r<rows;r++){const y=tw+r*(cw+tw);line(sx+y,bot,sx+y,g.H,{dash:1});line(sx+y+cw,bot,sx+y+cw,g.H,{dash:1})}
-      dim(fx+g.L,tyO,fx+g.L,tyO+tw,8,String(Math.round(tw*10)/10));
-    }
-  }
-  return {g,P,DM,TX};
-}
-function cadSvg(m,opts={}){
-  const {g,P,DM,TX}=cadModel(m);const pts=[...P.flatMap(p=>p.pts),...DM.flatMap(d=>[[d.x1,d.y1],[d.x2,d.y2]])];
-  let x0=Math.min(...pts.map(p=>p[0])),x1=Math.max(...pts.map(p=>p[0])),y0=Math.min(...pts.map(p=>p[1])),y1=Math.max(...pts.map(p=>p[1]));
-  const pad=Math.max(x1-x0,y1-y0)*0.12+14;x0-=pad;x1+=pad;y0-=pad;y1+=pad+Math.max(x1-x0,y1-y0)*0.12;
-  const W=x1-x0,H=y1-y0,s=1000/W;const X=x=>(x-x0)*s,Y=y=>(y1-y)*s;const fs=Math.max(12,Math.min(20,14));
-  const light=opts.light;const C=light?{bg:'#ffffff',grid:'#eef1f6',ln:'#1b2a6b',thin:'#5873b8',dim:'#c0392b',tx:'#111',frame:'#1b2a6b'}:{bg:'#0b1f3a',grid:'#12305a',ln:'#cfe8ff',thin:'#7fb6ea',dim:'#ffd479',tx:'#ffffff',frame:'#7fb6ea'};
-  let o=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 ${Math.round(H*s+70)}" class="cadsvg" font-family="Vazirmatn,Tahoma,sans-serif"><rect width="100%" height="100%" fill="${C.bg}"/>`;
-  o+=`<defs><pattern id="cg" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="${C.grid}" stroke-width="1"/></pattern><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 2L10 5L0 8z" fill="${C.dim}"/></marker></defs><rect width="100%" height="100%" fill="url(#cg)"/>`;
-  P.forEach(p=>{const d=p.pts.map((q,i)=>(i?'L':'M')+X(q[0]).toFixed(1)+' '+Y(q[1]).toFixed(1)).join('')+(p.closed?'Z':'');o+=`<path d="${d}" fill="none" stroke="${p.thin?C.thin:C.ln}" stroke-width="${p.thin?1.4:2.4}" ${p.dash?'stroke-dasharray="7 5"':''} stroke-linejoin="round" class="cadln"/>`});
-  DM.forEach(d=>{const vx=d.x2-d.x1,vy=d.y2-d.y1,len=Math.hypot(vx,vy)||1;const nx=-vy/len,ny=vx/len;const ox=nx*d.off,oy=ny*d.off;
-    const a=[X(d.x1+ox),Y(d.y1+oy)],b=[X(d.x2+ox),Y(d.y2+oy)];
-    o+=`<path d="M${X(d.x1)} ${Y(d.y1)}L${a[0]} ${a[1]}M${X(d.x2)} ${Y(d.y2)}L${b[0]} ${b[1]}" stroke="${C.dim}" stroke-width="1" opacity=".7"/>`;
-    o+=`<path d="M${a[0]} ${a[1]}L${b[0]} ${b[1]}" stroke="${C.dim}" stroke-width="1.3" marker-start="url(#ar)" marker-end="url(#ar)"/>`;
-    const mx=(a[0]+b[0])/2,my=(a[1]+b[1])/2;const vert=Math.abs(vx)<Math.abs(vy);
-    o+=`<text x="${mx+(vert?(d.off>0?14:-14):0)}" y="${my+(vert?4:(d.off<0?18:-7))}" fill="${C.dim}" font-size="${fs}" font-weight="700" text-anchor="middle" ${vert?`transform="rotate(-90 ${mx+(d.off>0?14:-14)} ${my+4})"`:''}>${D(d.txt)}</text>`});
-  TX.forEach(t=>{o+=`<text x="${X(t.x)}" y="${Y(t.y)}" fill="${C.tx}" font-size="${fs}" font-weight="800" text-anchor="middle" direction="rtl">${esc(t.txt)}</text>`});
-  const hh=Math.round(H*s);
-  o+=`<g transform="translate(560 ${hh+6})"><rect width="430" height="58" fill="${C.bg}" stroke="${C.frame}" stroke-width="1.6"/><path d="M0 29H430M300 0V58" stroke="${C.frame}" stroke-width="1"/>
-    <text x="292" y="21" fill="${C.tx}" font-size="14" font-weight="800" direction="rtl" text-anchor="start">${D(esc(m.title))}</text><text x="292" y="48" fill="${C.tx}" font-size="11.5" direction="rtl" text-anchor="start">${esc(S.settings.company||'')}</text>
-    <text x="365" y="21" fill="${C.dim}" font-size="12" text-anchor="middle">واحد: سانتی‌متر</text><text x="365" y="48" fill="${C.dim}" font-size="12" text-anchor="middle">${D(shamsi())}</text></g>
-    <rect x="3" y="3" width="994" height="${hh+64}" fill="none" stroke="${C.frame}" stroke-width="2"/></svg>`;
-  return o;
-}
-function cadDxf(m){
-  const {P,DM,TX}=cadModel(m);const L=[];const n=v=>(Math.round(v*1000)/1000).toString();
-  const ln=(x1,y1,x2,y2,layer)=>L.push('0','LINE','8',layer,'10',n(x1),'20',n(y1),'30','0','11',n(x2),'21',n(y2),'31','0');
-  const tx=(x,y,h,s,layer)=>L.push('0','TEXT','8',layer,'10',n(x),'20',n(y),'30','0','40',n(h),'1',s,'72','1','11',n(x),'21',n(y),'31','0');
-  P.forEach(p=>{const q=p.pts;for(let i=0;i<q.length-1;i++)ln(q[i][0],q[i][1],q[i+1][0],q[i+1][1],p.dash?'HIDDEN':p.thin?'DETAIL':'OUTLINE');if(p.closed)ln(q[q.length-1][0],q[q.length-1][1],q[0][0],q[0][1],p.dash?'HIDDEN':p.thin?'DETAIL':'OUTLINE')});
-  DM.forEach(d=>{const vx=d.x2-d.x1,vy=d.y2-d.y1,len=Math.hypot(vx,vy)||1;const nx=-vy/len*d.off,ny=vx/len*d.off;ln(d.x1,d.y1,d.x1+nx,d.y1+ny,'DIM');ln(d.x2,d.y2,d.x2+nx,d.y2+ny,'DIM');ln(d.x1+nx,d.y1+ny,d.x2+nx,d.y2+ny,'DIM');tx((d.x1+d.x2)/2+nx*1.25,(d.y1+d.y2)/2+ny*1.25,2.2,d.txt,'DIM')});
-  TX.forEach(t=>tx(t.x,t.y,2.6,t.en,'TEXT'));
-  return ['0','SECTION','2','HEADER','9','$INSUNITS','70','5','0','ENDSEC','0','SECTION','2','ENTITIES',...L,'0','ENDSEC','0','EOF'].join('\r\n');
-}
-function cadPngBlob(m){return new Promise(res=>{const svg=cadSvg(m,{light:true});const img=new Image();img.onload=()=>{const c=document.createElement('canvas');c.width=2000;c.height=Math.round(2000*img.height/img.width);const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(img,0,0,c.width,c.height);c.toBlob(res,'image/png')};img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg)})}
-function cadKeys(id){return ((S.smartCad||{})[id]||[]).filter(k=>S.images[k])}
-function renderSmartModel(p,m,models){
-  const fam=models.filter(x=>x.fam===m.fam);const idx=fam.indexOf(m);const next=fam[(idx+1)%fam.length],prev=fam[(idx-1+fam.length)%fam.length];
-  const tab=SM.tab||'view';const specs=prodSpecs(m);const g=prodGeom(m);const cads=cadKeys(m.id);
-  const tabs=[['view','نمای سه‌بعدی'],['spec','مشخصات فنی'],['cad','نقشه‌ی فنی (CAD)'],['sch','نمای شماتیک']];
-  let body='';
-  if(tab==='view')body=`<div class="smvis">${smartVisual(m)}</div>`;
-  else if(tab==='spec')body=`<div class="spgrid">${specs.map(([k,v],i)=>`<div class="sprow" style="--d:${i*40}ms"><small>${esc(k)}</small><b>${D(esc(v))}</b></div>`).join('')}</div><p class="smnote">مقادیر بر اساس ابعاد اسمی محصول محاسبه شده‌اند.</p>`;
-  else if(tab==='cad')body=`<div class="cadwrap">${cadSvg(m)}</div>
-    <div class="caddl"><button class="smbtn" data-dl="dxf">دانلود فایل اتوکد (DXF)</button><button class="smbtn" data-dl="svg">دانلود SVG</button><button class="smbtn" data-dl="png">دانلود عکس PNG</button></div>
-    ${cads.length?`<div class="smlab" style="margin-top:12px">نقشه‌های پیوست‌شده</div><div class="cadgal">${cads.map(k=>`<div class="cadit"><img src="${S.images[k]}" data-cz="${k}" alt="">${VIEWER?'':`<button class="smcopy" data-cdel="${k}">حذف</button>`}</div>`).join('')}</div>`:''}
-    ${VIEWER?'':`<div class="smup"><button class="smbtn" id="cadUp">＋ آپلود نقشه‌ی اتوکد (عکس یا خروجی PDF به‌صورت عکس)</button><small>نقشه‌های خودتان را هم می‌توانید کنار نقشه‌ی خودکار قرار دهید.</small></div>`}`;
-  else body=`<div class="schwrap"><div class="sch3d" style="--L:${g.L};--W:${g.W};--H:${g.H}">${isoBox(m.dims,m.unit==='متر مربع')}</div>
-    <div class="schlegend">${specs.slice(2,6).map(([k,v])=>`<div><small>${esc(k)}</small><b>${D(esc(v))}</b></div>`).join('')}</div></div>`;
-  p.innerHTML=`<div class="smart">${smartTop(`<a id="smHome">${esc(S.smartLabel||'کاتالوگ هوشمند')}</a> › ${esc(m.famName)}`)}
-    <div class="smcard smone"><div class="smhead"><span class="smkind">${esc(specs[0][1])}</span><h2 class="smtitle">${D(esc(m.title))}</h2></div>
-      <div class="smtabs">${tabs.map(([v,l])=>`<button class="smtab ${tab===v?'on':''}" data-tab="${v}">${l}</button>`).join('')}</div>
-      <div class="smbody">${body}</div></div>
-    <div class="smnav">${fam.length>1?`<button class="smbtn" id="smPrev"><small>قبلی</small>${D(esc(prev.title))}</button><button class="smbtn" id="smNext"><small>بعدی</small>${D(esc(next.title))}</button>`:''}<button class="smbtn" id="smBack">بازگشت به فهرست</button></div></div>`;
-  if(tab==='view')wireSmartVisual(p,m);
-  p.querySelectorAll('.smtab').forEach(b=>b.onclick=()=>{SM.tab=b.dataset.tab;renderSmart()});
-  p.querySelectorAll('[data-dl]').forEach(b=>b.onclick=async()=>{const nm=('arax-'+m.title).replace(/[\\/:*?"<>|\s]+/g,'-');
-    if(b.dataset.dl==='dxf')download(nm+'.dxf',cadDxf(m),'application/dxf');else if(b.dataset.dl==='svg')download(nm+'.svg',cadSvg(m,{light:true}),'image/svg+xml');else saveBlob(await cadPngBlob(m),nm+'.png')});
-  p.querySelectorAll('[data-cz]').forEach(im=>im.onclick=()=>{const ov=document.createElement('div');ov.className='smzoom';ov.innerHTML=`<img src="${S.images[im.dataset.cz]}" alt=""><span>✕</span>`;ov.onclick=()=>ov.remove();document.body.appendChild(ov)});
-  p.querySelectorAll('[data-cdel]').forEach(b=>b.onclick=()=>{const k=b.dataset.cdel;S.smartCad[m.id]=cadKeys(m.id).filter(x=>x!==k);delete S.images[k];save();renderSmart()});
-  const cu=p.querySelector('#cadUp');if(cu)cu.onclick=()=>{const inp=document.createElement('input');inp.type='file';inp.accept='image/*';inp.multiple=true;inp.onchange=async()=>{for(const f of inp.files){const u=await readImageUrl(f);if(!u)continue;const key='cad'+Date.now().toString(36)+Math.random().toString(36).slice(2,5);S.images[key]=u;S.smartCad=S.smartCad||{};(S.smartCad[m.id]=S.smartCad[m.id]||[]).push(key)}save();renderSmart();toast('نقشه اضافه شد')};inp.click()};
-  $('#smHome').onclick=$('#smBack').onclick=()=>{SM.view='home';renderSmart()};
-  const go=x=>{SM.id=x.id;SM.vis=0;renderSmart();p.scrollIntoView({block:'start'})};
-  if($('#smNext')){$('#smNext').onclick=()=>go(next);$('#smPrev').onclick=()=>go(prev)}
-}
 function renameDialog(){
   const catOf=s=>S.categories.find(c=>c.id===s.id);
   modal(`<h3>تغییر نام لیست‌ها</h3>
    <p class="hint" style="font-size:13.5px">نام هر لیست همان عنوانی است که روی دکمه‌های بالای «لیست‌های چاپی»، در لینک مشتری و در نام فایل‌های PDF و عکس نمایش داده می‌شود. عنوان بزرگ داخل خود برگه‌ی چاپی را هم می‌توانید همین‌جا تغییر دهید.</p>
    <div class="renlist">${S.sheets.map((s,i)=>`<div class="renrow"><label>نام دکمه<input data-rn="${i}" value="${esc(s.name)}"></label><label>عنوان داخل برگه‌ی چاپی<input data-rt="${i}" value="${esc(s.title||'')}"></label>${catOf(s)?`<label>نام گروه در بخش قیمت‌ها<input data-rc="${esc(s.id)}" value="${esc(catOf(s).name)}"></label>`:'<span></span>'}</div>`).join('')}
-    <div class="renrow"><label>نام دکمه‌ی کاتالوگ هوشمند<input id="rnSmart" value="${esc(S.smartLabel||'کاتالوگ هوشمند')}"></label><span></span><span></span></div>
     <div class="renrow"><label>نام دکمه‌ی کاتالوگ<input id="rnCat" value="${esc(S.catalogLabel||'کاتالوگ محصولات')}"></label><span></span><span></span></div></div>
    <div class="row"><button class="btn primary" id="rnOk">ثبت نام‌ها</button><button class="btn ghost" onclick="closeModal()">انصراف</button></div>`);
   $('#rnOk').onclick=()=>{
     document.querySelectorAll('[data-rn]').forEach(i=>{const v=i.value.trim();if(v)S.sheets[+i.dataset.rn].name=v});
     document.querySelectorAll('[data-rt]').forEach(i=>{const v=i.value.trim();if(v)S.sheets[+i.dataset.rt].title=v});
     document.querySelectorAll('[data-rc]').forEach(i=>{const v=i.value.trim();const c=S.categories.find(c=>c.id===i.dataset.rc);if(c&&v)c.name=v});
-    const sl=$('#rnSmart').value.trim();if(sl&&sl!=='کاتالوگ هوشمند')S.smartLabel=sl;else delete S.smartLabel;
     const cl=$('#rnCat').value.trim();if(cl&&cl!=='کاتالوگ محصولات')S.catalogLabel=cl;else delete S.catalogLabel;
     save();closeModal();go(VIEW);toast('نام‌ها ثبت شد');
   };
@@ -1788,9 +1101,9 @@ function renameDialog(){
 function visibilityDialog(){
   modal(`<h3>لیست‌هایی که نمایش داده شوند</h3>
    <p class="hint" style="font-size:13.5px">تیک هر لیستی را که می‌خواهید نمایش داده شود بزنید. لیست‌های بدون تیک در «لیست‌های چاپی»، «چاپ همه لیست‌ها» و فایل نسخه‌ی مشتری (لینک) نمایش داده نمی‌شوند. اطلاعات آن‌ها پاک نمی‌شود و هر وقت بخواهید دوباره نمایششان می‌دهید.</p>
-   <div class="vislist">${S.sheets.map(s=>{const cat=S.categories.find(c=>c.id===s.id)||S.categories.find(c=>c.id===({stair:'tcurb'})[s.id]);return `<label class="visrow" style="--c:${cat?cat.color:'#8aa'}"><input type="checkbox" data-vis="${s.id}" ${s.hidden?'':'checked'}><span class="dot"></span>${esc(s.name)}</label>`}).join('')}${S.catalog?`<label class="visrow" style="--c:#e63a2e"><input type="checkbox" data-vis="smart" ${S.smartHidden?'':'checked'}><span class="dot"></span>${esc(S.smartLabel||'کاتالوگ هوشمند')}</label><label class="visrow" style="--c:#b69cff"><input type="checkbox" data-vis="catalog" ${S.catalogHidden?'':'checked'}><span class="dot"></span>کاتالوگ محصولات</label>`:''}</div>
+   <div class="vislist">${S.sheets.map(s=>{const cat=S.categories.find(c=>c.id===s.id)||S.categories.find(c=>c.id===({stair:'tcurb'})[s.id]);return `<label class="visrow" style="--c:${cat?cat.color:'#8aa'}"><input type="checkbox" data-vis="${s.id}" ${s.hidden?'':'checked'}><span class="dot"></span>${esc(s.name)}</label>`}).join('')}${S.catalog?`<label class="visrow" style="--c:#b69cff"><input type="checkbox" data-vis="catalog" ${S.catalogHidden?'':'checked'}><span class="dot"></span>کاتالوگ محصولات</label>`:''}</div>
    <div class="row"><button class="btn" id="visAll">نمایش همه</button><button class="btn ghost" id="visNone">پنهان کردن همه</button><div class="spacer"></div><button class="btn primary" onclick="closeModal()">تأیید</button></div>`);
-  const apply=()=>{document.querySelectorAll('[data-vis]').forEach(c=>{if(c.dataset.vis==='catalog'){S.catalogHidden=!c.checked;return}if(c.dataset.vis==='smart'){S.smartHidden=!c.checked;return}const s=S.sheets.find(x=>x.id===c.dataset.vis);if(s)s.hidden=!c.checked});save();renderLists()};
+  const apply=()=>{document.querySelectorAll('[data-vis]').forEach(c=>{if(c.dataset.vis==='catalog'){S.catalogHidden=!c.checked;return}const s=S.sheets.find(x=>x.id===c.dataset.vis);if(s)s.hidden=!c.checked});save();renderLists()};
   document.querySelectorAll('[data-vis]').forEach(c=>c.onchange=apply);
   $('#visAll').onclick=()=>{document.querySelectorAll('[data-vis]').forEach(c=>c.checked=true);apply()};
   $('#visNone').onclick=()=>{document.querySelectorAll('[data-vis]').forEach(c=>c.checked=false);apply()};
@@ -1798,49 +1111,33 @@ function visibilityDialog(){
 function catalogOn(){return !!S.catalog&&!S.catalogHidden}
 const BOOK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 4.5A1.5 1.5 0 015.5 3H19v15H5.5A1.5 1.5 0 004 19.5z"/><path d="M4 19.5A1.5 1.5 0 005.5 21H19v-3M8 7h7M8 10.5h7"/></svg>';
 function renderLists(){
-  if(typeof SM!=='undefined'){cancelAnimationFrame(SM.raf)}
   const vis=S.sheets.filter(s=>!s.hidden);const cat=catalogOn();
-  const smart=!S.smartHidden&&vis.length>0;const nShown=vis.length+(cat?1:0)+(smart?1:0),nAll=S.sheets.length+(S.catalog?1:0)+1;
+  const nShown=vis.length+(cat?1:0),nAll=S.sheets.length+(S.catalog?1:0);
   const tools=`<div class="navtools"><button class="btn primary" id="printAll">${ICON.print}چاپ همه لیست‌ها</button>${VIEWER?'':`<button class="btn" id="visBtn" style="border-color:var(--blue)">${ICON.eye}انتخاب لیست‌های نمایشی (${D(nShown)} از ${D(nAll)})</button><button class="btn" id="renBtn" style="border-color:var(--violet)">${ICON.edit}تغییر نام لیست‌ها</button><button class="btn" id="custLink" style="border-color:var(--amber)">${ICON.share}نسخه‌ی مشتری (لینک)</button>`}${addrQuickSelect()}${VIEWER||S.catalog?'':`<button class="btn" id="catAdd" style="border-color:var(--violet)">${BOOK}افزودن کاتالوگ PDF</button>`}</div>`;
   const wire=()=>{if($('#addrSel'))$('#addrSel').onchange=e=>{S.settings.activeAddr=+e.target.value;save();renderLists();toast('آدرس پایین لیست‌ها عوض شد')};if(!VIEWER){$('#visBtn').onclick=visibilityDialog;$('#renBtn').onclick=renameDialog;$('#custLink').onclick=customerDialog;if($('#catAdd'))$('#catAdd').onclick=()=>{curSheet='catalog';pickCatalog()}}
     $('#printAll').onclick=()=>vis.length?doPrint(vis):toast('هیچ لیستی برای چاپ انتخاب نشده است');
-    document.querySelectorAll('.sidenav .nt').forEach(b=>b.onclick=()=>{curSheet=b.dataset.s;renderLists();if(innerWidth<=900)setTimeout(()=>{const x=$('#catPanel')||document.querySelector('.lvmain');if(x)x.scrollIntoView({behavior:'smooth',block:'start'})},60)})};
+    document.querySelectorAll('.navgrid .nt').forEach(b=>b.onclick=()=>{curSheet=b.dataset.s;renderLists();if(curSheet==='catalog')setTimeout(()=>{const x=$('#catPanel');if(x)x.scrollIntoView({behavior:'smooth',block:'start'})},60)})};
   if(!vis.length&&!cat){
     $('#view').innerHTML=`${tools}<div class="empty">هیچ لیستی برای نمایش انتخاب نشده است.${VIEWER?'':' دکمه‌ی «انتخاب لیست‌های نمایشی» را بزنید.'}</div>`;wire();return;
   }
-  if(VIEWER&&curSheet===null){
-    // customer link: start with the menu of lists (and catalog) to choose from
-    const c0=s=>S.categories.find(c=>c.id===s.id)||S.categories.find(c=>c.id===({stair:'tcurb'})[s.id]);
-    let mt=navRows(vis).flat().map(s=>{const c=c0(s);return `<button class="nt" data-s="${s.id}" style="--c:${c?c.color:'#8aa'}">${BRICK}<span>${esc(s.name)}</span></button>`}).join('');
-    if(smart)mt+=`<button class="nt catt smartt" data-s="smart" style="--c:#e63a2e">${SPARK}<span>${esc(S.smartLabel||'کاتالوگ هوشمند')}</span></button>`;
-    if(cat)mt+=`<button class="nt catt" data-s="catalog" style="--c:#b69cff">${BOOK}<span>${esc(S.catalogLabel||'کاتالوگ محصولات')}</span></button>`;
-    $('#view').innerHTML=`<div class="menuhome"><h2>فهرست محصولات</h2><p class="hint">برای دیدن قیمت‌ها، یکی از لیست‌ها${cat?' یا کاتالوگ':''} را انتخاب کنید.</p><div class="menugrid">${mt}</div></div>`;
-    document.querySelectorAll('.menugrid .nt').forEach(b=>b.onclick=()=>{curSheet=b.dataset.s;renderLists();window.scrollTo({top:0});setTimeout(()=>{if(innerWidth<=900){const x=document.querySelector('.lvmain');if(x)x.scrollIntoView({block:'start'})}},40)});
-    return;
-  }
   if(curSheet==='catalog'&&!cat)curSheet=null;
   if(!vis.length)curSheet='catalog';
-  if(curSheet==='smart'&&!smart)curSheet=null;
-  const sh=(curSheet==='catalog'||curSheet==='smart')?null:(vis.find(s=>s.id===curSheet)||vis[0]);if(sh)curSheet=sh.id;
-  const tile=s=>{const c=S.categories.find(c=>c.id===s.id)||S.categories.find(c=>c.id===({stair:'tcurb'})[s.id]);return `<button class="nt ${s.id===curSheet?'on':''}" data-s="${s.id}" style="--c:${c?c.color:'#8aa'}">${BRICK}<span>${esc(s.name)}</span></button>`};
-  let tiles=navRows(vis).flat().map(tile).join('');
-  if(smart)tiles+=`<button class="nt ${curSheet==='smart'?'on':''}" data-s="smart" style="--c:#e63a2e">${SPARK}<span>${esc(S.smartLabel||'کاتالوگ هوشمند')}</span></button>`;
-  if(cat)tiles+=`<button class="nt ${curSheet==='catalog'?'on':''}" data-s="catalog" style="--c:#b69cff">${BOOK}<span>${esc(S.catalogLabel||'کاتالوگ محصولات')}</span></button>`;
-  const side=extra=>`<aside class="lvside"><div class="sidenav">${tiles}</div>${extra||''}${tools}</aside>`;
-  const back=VIEWER?`<button class="btn backbtn" id="backMenu">☰ بازگشت به فهرست محصولات</button>`:'';
-  if(!sh&&curSheet==='smart'){$('#view').innerHTML=`<div class="lv">${side('')}<section class="lvmain">${back}<div id="smartPanel"></div></section></div>`;if($('#backMenu'))$('#backMenu').onclick=()=>{curSheet=null;renderLists();window.scrollTo({top:0})};wire();renderSmart();return}
-  if(!sh){$('#view').innerHTML=`<div class="lv">${side('')}<section class="lvmain">${back}<div id="catPanel"></div></section></div>`;if($('#backMenu'))$('#backMenu').onclick=()=>{curSheet=null;renderLists();window.scrollTo({top:0})};wire();renderCatalogPanel();return}
-  $('#view').innerHTML=`<div class="lv">${side(`<div class="sideact">
-        <div class="sidecap">${esc(sh.name)}</div>
+  const sh=curSheet==='catalog'?null:(vis.find(s=>s.id===curSheet)||vis[0]);if(sh)curSheet=sh.id;
+  const rows=navRows(vis).map(r=>`<div class="navrow">${r.map(s=>{const c=S.categories.find(c=>c.id===s.id)||S.categories.find(c=>c.id===({stair:'tcurb'})[s.id]);return `<button class="nt ${s.id===curSheet?'on':''}" data-s="${s.id}" style="--c:${c?c.color:'#8aa'}">${BRICK}<span>${esc(s.name)}</span></button>`}).join('')}</div>`);
+  if(cat)rows.push(`<div class="navrow"><button class="nt ${curSheet==='catalog'?'on':''}" data-s="catalog" style="--c:#b69cff">${BOOK}<span>${esc(S.catalogLabel||'کاتالوگ محصولات')}</span></button></div>`);
+  if(!sh){$('#view').innerHTML=`<div class="navgrid">${rows.join('')}</div>${tools}<div id="catPanel"></div>`;wire();renderCatalogPanel();return}
+  $('#view').innerHTML=`<div class="navgrid">${rows.join('')}</div>
+    ${tools}
+    <div class="lists1">
+      <div class="editbar">
         <button class="btn primary" id="printOne">${ICON.print}چاپ / ذخیره PDF همین لیست</button>
-        <button class="btn" id="shareOne" style="border-color:var(--teal)">${ICON.share}ارسال همین لیست</button>
-        ${VIEWER?'':`<button class="btn ${editing?'warn':''}" id="editT">${ICON.edit}${editing?'پایان ویرایش':'ویرایش متن‌ها و اتصال قیمت‌ها'}</button>`}
-      </div>`)}
-    <section class="lvmain">
-      ${back}${VIEWER?'':`<p class="hint" style="margin:0 0 8px">${editing?'روی هر متن کلیک کنید و بنویسید. زیر هر قیمت می‌توانید کالای متصل را عوض کنید. {month} و {year} و {deposit} خودکار پر می‌شوند.':'قیمت‌ها مستقیماً از بخش «قیمت‌ها» خوانده می‌شوند.'}</p>`}
+        <button class="btn" id="shareOne" style="border-color:var(--teal)">${ICON.share}ارسال</button>
+        ${VIEWER?'':`<button class="btn ${editing?'warn':''}" id="editT">${ICON.edit}${editing?'پایان ویرایش':'ویرایش متن‌ها و اتصال قیمت‌ها'}</button>
+        <span class="hint">${editing?'روی هر متن کلیک کنید و بنویسید. زیر هر قیمت می‌توانید کالای متصل را عوض کنید. {month} و {year} و {deposit} خودکار پر می‌شوند.':'قیمت‌ها مستقیماً از بخش «قیمت‌ها» خوانده می‌شوند.'}</span>`}
+      </div>
       <div class="stage"><div id="pageHost" class="${editing?'editing':''}">${pageHtml(sh,editing)}</div></div>
-    </section></div>`;
-  wire();if($('#backMenu'))$('#backMenu').onclick=()=>{curSheet=null;renderLists();window.scrollTo({top:0})};
+    </div>`;
+  wire();
   if(!VIEWER){$('#editT').onclick=()=>{editing=!editing;renderLists()}}
   $('#printOne').onclick=()=>doPrint([sh]);
   $('#shareOne').onclick=()=>shareDialog(sh);
@@ -2274,7 +1571,7 @@ function renderOnlineSite(){
   $('#onKeyNew').onclick=()=>confirmBox('ساخت کلید جدید','بعد از ساخت کلید جدید باید فایل arax-api.php را دوباره بسازید و روی سایت جایگزین کنید.','ساخت کلید جدید',()=>{delete o.key;onlineCfg();o.imgHash='';o.catKey='';save();renderOnline()});
 }
 /* ---------- ONLINE LINK via GitHub Pages (free, no own server) ---------- */
-const BUILD_ID='c1b13f41d8';
+const BUILD_ID='65d49484d9';
 function ghCfg(){const o=onlineCfg();o.gh=o.gh||{repo:'arax-pricelist',token:'',owner:'',api:'https://api.github.com',files:{}};o.gh.files=o.gh.files||{};return o.gh}
 function ghBase(){const g=ghCfg();if(!g.owner)return '';return g.repo.toLowerCase()===(g.owner+'.github.io').toLowerCase()?`https://${g.owner.toLowerCase()}.github.io/`:`https://${g.owner.toLowerCase()}.github.io/${g.repo}/`}
 async function gh(method,path,body){const g=ghCfg();
@@ -2579,11 +1876,6 @@ function renderSettings(){
   $('#bReset').onclick=()=>confirmBox('بازگشت به اطلاعات اکسل','کالاها، قیمت‌ها و متن‌های لیست‌ها به حالت فایل اکسل برمی‌گردند.','بازگشت',()=>{const d=defaults();S.products=d.products;S.sheets=d.sheets;S.categories=d.categories;S.settings.pct=d.settings.pct;S.settings.step=d.settings.step;S.settings.month=d.settings.month;S.settings.year=d.settings.year;S.images=d.images;save();renderChrome();toast('اطلاعات اکسل برگردانده شد')});
 }
 
-
-/* dynamic tilt / spotlight on cards */
-document.addEventListener('pointermove',e=>{const el=e.target.closest&&e.target.closest('.sidenav .nt,.menugrid .nt,.smtile');document.querySelectorAll('.nt[style*="--rx"],.smtile[style*="--rx"]').forEach(x=>{if(x!==el){x.style.removeProperty('--rx');x.style.removeProperty('--ry')}});
-  if(!el||e.pointerType==='touch')return;const r=el.getBoundingClientRect();const px=(e.clientX-r.left)/r.width,py=(e.clientY-r.top)/r.height;
-  el.style.setProperty('--ry',((px-.5)*10).toFixed(2)+'deg');el.style.setProperty('--rx',((.5-py)*8).toFixed(2)+'deg');el.style.setProperty('--mx',(px*100).toFixed(1)+'%');el.style.setProperty('--my',(py*100).toFixed(1)+'%')},{passive:true});
 if(VIEWER)document.body.classList.add('viewer');
 migrate();save();bootPersistence();
 if(VIEWER&&S.onlineSrc)setTimeout(onlineLoad,50);
